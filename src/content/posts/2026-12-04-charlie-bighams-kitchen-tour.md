@@ -46,7 +46,7 @@ They also talked about sustainability. They care about it, and being profitable 
 
 ## What I took away
 
-I expected more automation and less manual labour. It really is manual labour: people standing there doing one single task, like on an assembly line. I also expected something more homemade, but maybe I don't know the brand well enough. I don't want to sound snobbish, but I don't buy ready meals like these, so I'm not their target audience.
+It really is an assembly line, and I didn't expect that. I expected either something more homemade and simple, or something more automated. Not rows of people standing there, each doing one single task all day. But maybe I don't know the brand well enough. I don't want to sound snobbish, but I don't buy ready meals like these, so I'm not their target audience.
 
 On the way back I was talking about it with other volunteers. When I visited [Amazon's fulfillment center](/blog/amazon-fulfillment-center-tour), I had almost no expectations. I went in expecting the worst, and it was a bit better than that. Here I expected something better, and I came back with lower expectations. I expected something more ethical, not in how the food is made, I can't judge that, but in how the workers are managed.
 
