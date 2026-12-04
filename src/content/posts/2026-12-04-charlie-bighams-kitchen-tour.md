@@ -24,7 +24,7 @@ They were very, very strict about hygiene. Two volunteers had long nails and had
 
 ## Almost everything by hand
 
-The production part was interesting, but I didn't expect so much manual work. Almost everything is done by hand, except of course the boiling. We saw them make mashed potatoes in giant 230-litre boilers, in batches of 230 kg, and there were also giant tanks where the meat was roasted.
+The production part was interesting, but I didn't expect so much manual work. Almost everything is done by hand, except of course the boiling, braising and so on. We saw them make mashed potatoes in giant 230-litre boilers, in batches of 230 kg, and there were also giant tanks where the meat was roasted.
 
 We followed the food from storage, with potatoes already cut and meat arriving, to how the meat was cut (chicken diced by hand, for example), to how rice, vegetables and sauces were cooked.
 
