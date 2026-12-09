@@ -126,11 +126,6 @@ const resume = {
 				"predicts the setlist for an upcoming gig and builds you a Spotify playlist, from a Next.js backend that mashes up a bunch of third-party APIs.",
 		},
 		{
-			link: { text: "Moon", url: "https://moon.sirlisko.com" },
-			blurb:
-				"a live 3D Moon showing its real phase and position from where you stand, rendered with Three.js on NASA imagery.",
-		},
-		{
 			blurb:
 				"Freelance sites with WordPress, Gatsby and Astro, with headless CMS (Sanity.io and others), payment integrations (Stripe and others) and serverless features on Netlify Functions, AWS Lambda, and Cloudflare Workers.",
 		},
