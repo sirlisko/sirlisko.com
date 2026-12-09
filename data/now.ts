@@ -6,7 +6,7 @@ export interface Section {
 }
 
 /** Year and month, as a `<time datetime>` takes it. */
-export const NOW_LAST_UPDATED = "2026-11";
+export const NOW_LAST_UPDATED = "2026-12";
 
 const ext = (href: string, text: string) =>
 	`<a href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
@@ -19,6 +19,7 @@ export const sections: Section[] = [
 			`Full-time on ${ext("https://talelock.com", "Talelock")}, story-driven treasure hunts played on your phone. I <a href="/blog/talelock">launched it</a> in October. Two hunts are live: ${ext("https://talelock.com/hunts/walthamstow", "The Strawberry Thief Strikes Again")} in Walthamstow and ${ext("https://talelock.com/hunts/soho", "The Last Round of Sidney Bell")} in Soho. For a tiny free taste, try ${ext("https://talelock.com/play?code=GRUDGE", "the story of Reginald the pigeon")}.`,
 			`Now writing ${ext("https://talelock.com/hunts/national-gallery", "Cupid Was There")}, a date-night hunt in the National Gallery where Cupid makes a mess.`,
 			`I also write ${ext("https://talelock.com/made-for-you", "hunts made for one person")}, built around their names, places and running jokes. A good present, if you are looking for one.`,
+			`Also building ${ext("https://soundgoyle.com", "Soundgoyle")}, a soundboard for D&D and other tabletop RPGs: music, ambience and effects for every scene, in the room or over Discord. Free to start, with more collections in Encore.`,
 			`Also running ${ext("https://barbooto.com", "Barbooto")}, a small software consultancy. Right now building the website for a London theatre company. Got a project in mind? If you need someone who's been fighting with the web since the Netscape/IE5 days, we might be a good fit.`,
 			'Drop a line at <a href="mailto:ciao@barbooto.com">ciao@barbooto.com</a>.',
 		],
@@ -28,7 +29,7 @@ export const sections: Section[] = [
 		title: "Tabletop games, all of them",
 		content: [
 			`${ext("https://ogreballerino.com", "Ogre&nbsp;Ballerino")}, the community for Italian-speaking tabletop players in London, keeps growing: new people on Discord, more websites and side projects around it. I built a few Discord bots for it, for session summaries and notifications.`,
-			`Building ${ext("https://canterino.ogreballerino.com/", "Canterino")}, a tool to play music and sound effects at the table. It's only for Ogre Ballerino members, and our groups already use it in their sessions.`,
+			"Soundgoyle started here, as a sound tool for Ogre Ballerino members. Our groups still use it every session, and now anyone can.",
 			`Playing <strong>Curse of Strahd</strong> as Tariq Cornelius, a halfling Divination Wizard with strong opinions about fate and a questionable track record predicting it. We play every week and the group works really well together. The sessions end up in a ${ext("https://strahd.ogreballerino.com/", "campaign journal")} (in Italian, sorry).`,
 			`Our <strong>Call of Cthulhu</strong> campaign is back, and I'm playing my investigator Agatha Fletcher again. Its ${ext("https://ombre.ogreballerino.com/", "journal")} is in Italian too.`,
 		],
