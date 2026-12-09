@@ -154,7 +154,7 @@ const generatePdf = async (browser, baseUrl, path, outPath) => {
 // private PDFs need a build each rather than a querystring on one preview.
 const withPreview = async (env, outDir, run) => {
 	console.log("Building...");
-	execSync(`pnpm build --outDir "${outDir}"`, {
+	execSync(`pnpm exec astro build --outDir "${outDir}"`, {
 		stdio: "inherit",
 		env: { ...process.env, ...env },
 	});
