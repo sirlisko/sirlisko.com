@@ -23,6 +23,26 @@ export type Project = ProjectWithLogo | ProjectWithIcon | ProjectWithScreenshot;
 
 export const projects = [
 	{
+		title: "Soundgoyle",
+		description: [
+			"A soundboard for tabletop RPGs: build scenes from music, ambience and effect pads, then run them live at the table.",
+			"The browser mixes everything with Web Audio and streams the exact same mix into a Discord voice channel, with no re-encoding on the server.",
+		],
+		screenshot: "soundgoyle",
+		links: {
+			Website: "https://soundgoyle.com",
+		},
+		tech: [
+			"React",
+			"TypeScript",
+			"Web Audio API",
+			"Fastify",
+			"SQLite",
+			"Discord API",
+			"WebSockets",
+		],
+	},
+	{
 		title: "Talelock",
 		description: [
 			"Story-driven treasure hunts played on your phone. No app, no account, just a link.",

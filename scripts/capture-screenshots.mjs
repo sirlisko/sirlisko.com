@@ -14,6 +14,7 @@ const SIMPLE_CAPTURES = {
 	pizzaclub: "https://pizzaclub.sirlisko.com/",
 	rainylondon: "https://rainylondon.sirlisko.com",
 	strahd: "https://strahd.ogreballerino.com",
+	soundgoyle: "https://soundgoyle.com",
 	talelock: "https://talelock.com",
 	pixelicons: "https://pixelicons.sirlisko.com",
 	zoommeme: "https://zoomme.me",
