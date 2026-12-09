@@ -116,6 +116,11 @@ const resume = {
 	],
 	sideQuests: [
 		{
+			link: { text: "Soundgoyle", url: "https://soundgoyle.com" },
+			blurb:
+				"a soundboard for tabletop RPGs, mixed in the browser with Web Audio and streamed into Discord voice channels.",
+		},
+		{
 			link: { text: "GigPlayList", url: "https://gigplaylist.sirlisko.com" },
 			blurb:
 				"predicts the setlist for an upcoming gig and builds you a Spotify playlist, from a Next.js backend that mashes up a bunch of third-party APIs.",
