@@ -151,11 +151,11 @@ At the top, though, I got lucky: it was just me and two French travellers, and t
 
 The way down was slippery and unpleasant, and getting back to the station meant negotiating with a handful of competing tuk-tuk drivers. I managed a decent price, and got to the station with plenty of time to spare, just as another downpour started. The whole day had gone remarkably well: the ticket, the weather holding off exactly when it needed to, all of it. The mountains in the distance at sunset, rain visible falling somewhere far off, were genuinely beautiful. The only downside was a two-hour delay caused by the storm, which had me worried about a late check-in at my hotel, though it worked out fine in the end.
 
-In Vientiane itself I took an evening walk, but didn't find much going on despite it being a weekend. There are bars and a small nightlife scene, but nothing that stuck with me. The ride from the station into town was long, the station sits well outside the centre, and going through the town's main illuminated arch by tuk-tuk after dark was a nice moment on its own.
-
 ## Vientiane, and back to Bangkok
 
-In Vientiane I started at the _COPE Centre_, a museum about landmines and unexploded ordnance left over from decades of conflict, and the prosthetics made for the people still affected by it. Genuinely moving, the testimonies and the exhibits stayed with me.[^6]
+In Vientiane I took an evening walk, but didn't find much going on despite it being a weekend. There are bars and a small nightlife scene, but nothing that stuck with me. The ride from the station into town was long, the station sits well outside the centre, and going through the town's main illuminated arch by tuk-tuk after dark was a nice moment on its own.
+
+The next day I started at the _COPE Centre_, a museum about landmines and unexploded ordnance left over from decades of conflict, and the prosthetics made for the people still affected by it. Genuinely moving, the testimonies and the exhibits stayed with me.[^6]
 
 For lunch I found a place serving proper local food: papaya salad, mushroom larb, and sticky rice, both excellent and cheap. I also tried the local coffee tradition, a cup of coffee and a cup of green tea served together with some condensed milk, drunk one after the other while people sit and talk. The owner explained it's meant as a social ritual, a reason to slow down and chat.
 
