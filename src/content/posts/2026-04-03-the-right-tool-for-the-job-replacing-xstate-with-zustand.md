@@ -79,7 +79,7 @@ const useStore = create<StoreState>()(
 
 Zustand's `persist` middleware handles AsyncStorage serialization, rehydration on app startup, and versioned storage (all things the XState implementation had to manage manually with custom actions and reducers).
 
-### 2. Business Logic as Pure Functions
+### 2. Business Logic as Plain Functions
 
 The key architectural decision was extracting the calculation logic into a standalone utility (`calculator-engine.ts`) rather than encoding it as state machine actions:
 
@@ -107,7 +107,7 @@ export const getRetirementIncomeRounded = async (
 };
 ```
 
-These are plain functions. They can be called from any component, tested with simple input/output assertions, and composed without understanding state machine semantics. No guards, no transitions, no events: just data in, data out.
+These are plain functions. They can be called from any component, tested with simple input/output assertions, and composed without understanding state machine semantics. No guards, no transitions, no events.
 
 ### 3. Simplified Component Integration
 
@@ -142,7 +142,7 @@ No context providers wrapping the component tree. No event objects to construct.
 ## What We Added
 
 - A few lines in the existing Zustand store
-- `src/lib/utils/calculator-engine.ts` — pure utility functions
+- `src/lib/utils/calculator-engine.ts` — utility functions
 
 The net result was approximately **80% less state management code**. We also removed the XState and `@xstate/react` dependencies entirely.
 
