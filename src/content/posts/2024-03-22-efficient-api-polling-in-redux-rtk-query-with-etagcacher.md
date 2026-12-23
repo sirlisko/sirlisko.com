@@ -2,6 +2,7 @@
 title: Efficient API Polling in Redux RTK Query with EtagCacher
 description: How to build a reusable caching utility that optimises API requests through ETag tracking and smart polling strategies.
 pubDatetime: 2024-03-22
+modDatetime: 2026-12-23
 tags:
   - dev
 ---
@@ -331,9 +332,10 @@ EtagCacher has some limitations:
 
 1. **Server Support**: The server must support and return proper ETags.
 2. **Memory Usage**: The utility keeps the state in memory, which could grow larger if tracking many resources.
-3. **Component Unmounting**: If a component unmounts, polling will continue until the retry limit is reached.
+3. **Component Unmounting**: If no mounted component uses the query anymore, RTK Query removes it instead of fetching it again, so polling stops. It continues the next time the query runs.
 4. **Network Issues**: Network interruptions can affect the polling mechanism.
-5. **Full Responses**: Each poll downloads the whole response and only compares the ETag on the client, so the savings come from polling less, not from smaller responses.
+5. **Full Responses**: The class only compares the ETag on the client, so its savings come from polling less, not from smaller responses. The browser can help here: if it is allowed to cache the response, it sends the ETag back by itself, and the server can answer with an empty `304`.
+6. **Cross-Origin Requests**: If the API is on another domain, the ETag is readable only if the server sends `Access-Control-Expose-Headers: ETag`. Without it the ETag is always empty, and polling goes on until the retry limit.
 
 ## Conclusion
 
