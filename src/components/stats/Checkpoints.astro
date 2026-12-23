@@ -63,7 +63,10 @@ const KIND_LABELS: Record<Kind, string> = {
 			>
 				<div class="bars">
 					{blog.years.map(({ year, posts }) => (
-						<span class="year" title={`${year}: ${posts} ${posts === 1 ? "post" : "posts"}`}>
+						<span
+							class="year"
+							title={`${year}: ${posts} ${posts === 1 ? "post" : "posts"}`}
+						>
 							<span style={`--n: ${posts}`}></span>
 						</span>
 					))}
@@ -80,7 +83,10 @@ const KIND_LABELS: Record<Kind, string> = {
 		</li>
 		{countries && (
 			<li>
-				<p class="value">{countries.count}<span> countries</span></p>
+				<p class="value">
+					{countries.count}
+					<span> countries</span>
+				</p>
 				<p>{countries.percentage}% of the world, and counting.</p>
 				<a href={countries.profile}>See the map on Been</a>
 			</li>
@@ -98,7 +104,9 @@ const KIND_LABELS: Record<Kind, string> = {
 		{films && (
 			<li>
 				<p class="value">
-					{films.thisYear}{!films.complete && "+"}<span> films in {year}</span>
+					{films.thisYear}
+					{!films.complete && "+"}
+					<span> films in {year}</span>
 				</p>
 				<FilmLine label="Last watched" film={films.latest} />
 				{films.best && films.best !== films.latest && (
@@ -109,7 +117,10 @@ const KIND_LABELS: Record<Kind, string> = {
 		)}
 		{books && (
 			<li>
-				<p class="value">{books.read}<span> books read</span></p>
+				<p class="value">
+					{books.read}
+					<span> books read</span>
+				</p>
 				<p>{number.format(books.pages)} pages, at least.</p>
 				<a href={GOODREADS_PROFILE}>Open the shelves on Goodreads</a>
 			</li>
@@ -117,13 +128,15 @@ const KIND_LABELS: Record<Kind, string> = {
 		{music && (
 			<li>
 				<p class="value">
-					{number.format(music.scrobbles)}<span> plays</span>
+					{number.format(music.scrobbles)}
+					<span> plays</span>
 				</p>
 				<p>
 					Songs played since {music.since}.
 					{music.top.length > 0 && (
 						<>
-							{" "}Most played these past few months:{" "}
+							{" "}
+							Most played these past few months:{" "}
 							{music.top.map(({ name, url }, i) => (
 								<>
 									{i > 0 && (i === music.top.length - 1 ? " and " : ", ")}

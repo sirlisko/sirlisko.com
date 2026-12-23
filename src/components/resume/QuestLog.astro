@@ -27,7 +27,11 @@ const { experiences, earlier } = Astro.props;
 				</span>
 				<span class="label">{exp.when}</span>
 			</h3>
-			<ul>{exp.blurb.map((b) => <li>{b}</li>)}</ul>
+			<ul>
+				{exp.blurb.map((b) => (
+					<li>{b}</li>
+				))}
+			</ul>
 		</article>
 	))}
 	<p class="earlier">

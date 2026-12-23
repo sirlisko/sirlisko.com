@@ -29,7 +29,9 @@ const CAR = [
 	shape-rendering="crispEdges"
 	aria-hidden="true"
 >
-	{Object.entries(spritePaths(CAR)).map(([ink, d]) => <path class={ink} d={d} />)}
+	{Object.entries(spritePaths(CAR)).map(([ink, d]) => (
+		<path class={ink} d={d} />
+	))}
 </svg>
 
 <style>

@@ -49,7 +49,9 @@ const DESCRIPTION = "Every long walk on the blog, on one map.";
 				<li>
 					<a href={url} class="row" data-menu-item>
 						<span class="title">{title}</span>
-						{distance > 0 && <span class="distance">{distance.toFixed(1)} km</span>}
+						{distance > 0 && (
+							<span class="distance">{distance.toFixed(1)} km</span>
+						)}
 					</a>
 				</li>
 			))}

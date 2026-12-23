@@ -55,19 +55,34 @@ const screen = loadScreen && (await loadScreen()).default;
 				formats={["avif"]}
 				fallbackFormat="webp"
 				widths={[640, 1280]}
-				sizes={big
-					? `(max-width: 670px) calc(100vw - 68px), (max-width: 1010px) calc(50vw - 60px), ${lead ? 690 : 320}px`
-					: "112px"}
+				sizes={
+					big
+						? `(max-width: 670px) calc(100vw - 68px), (max-width: 1010px) calc(50vw - 60px), ${lead ? 690 : 320}px`
+						: "112px"
+				}
 				alt=""
 				loading={eager ? "eager" : "lazy"}
 				fetchpriority={priority ? "high" : undefined}
 				decoding="async"
 			/>
 		) : "logo" in p ? (
-			<img class:list={["logo", { inv: p.invertIcon }]} src={p.logo} alt="" width={48} height={48} loading="lazy" />
+			<img
+				class:list={["logo", { inv: p.invertIcon }]}
+				src={p.logo}
+				alt=""
+				width={48}
+				height={48}
+				loading="lazy"
+			/>
 		) : (
 			sprite && (
-				<svg class="sprite" viewBox={`0 0 ${GRID} ${GRID}`} width={48} height={48} aria-hidden="true">
+				<svg
+					class="sprite"
+					viewBox={`0 0 ${GRID} ${GRID}`}
+					width={48}
+					height={48}
+					aria-hidden="true"
+				>
 					<path d={sprite} />
 				</svg>
 			)
@@ -98,7 +113,10 @@ const screen = loadScreen && (await loadScreen()).default;
 						rel="noopener noreferrer"
 						data-track="project"
 						data-track-name={p.title}
-						data-track-link={l.label}>{l.label}</a>
+						data-track-link={l.label}
+					>
+						{l.label}
+					</a>
 				))}
 			</p>
 		)}

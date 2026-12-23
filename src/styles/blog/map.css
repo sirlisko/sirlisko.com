@@ -5,14 +5,14 @@
 
 /* A bare data-map-state pins the loading or failed screen, for /style */
 html
-:is(
-	.leaflet-container,
-	[data-gpx-tracks],
-	[data-gpx-walks],
-	[data-gpx-map],
-	[data-route-map],
-	[data-map-state]
-) {
+	:is(
+		.leaflet-container,
+		[data-gpx-tracks],
+		[data-gpx-walks],
+		[data-gpx-map],
+		[data-route-map],
+		[data-map-state]
+	) {
 	--gb-darkest: var(--foreground);
 	--gb-dark: var(--muted-foreground);
 	--gb-light: var(--pea);
@@ -29,13 +29,13 @@ html
 
 /* Shown until Leaflet fills the map in, or for good if it can't load */
 html
-:is(
-	[data-gpx-tracks],
-	[data-gpx-walks],
-	[data-gpx-map],
-	[data-route-map],
-	[data-map-state]
-):empty {
+	:is(
+		[data-gpx-tracks],
+		[data-gpx-walks],
+		[data-gpx-map],
+		[data-route-map],
+		[data-map-state]
+	):empty {
 	display: grid;
 	place-items: center;
 

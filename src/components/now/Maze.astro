@@ -30,7 +30,9 @@ const ghost = GHOSTS[index % GHOSTS.length] ?? GHOSTS[0];
 	{s.content.map((p) => <p set:html={p} />)}
 	{s.tags && s.tags.length > 0 && (
 		<div class="tags">
-			{s.tags.map((tag) => <span class="tag">{tag}</span>)}
+			{s.tags.map((tag) => (
+				<span class="tag">{tag}</span>
+			))}
 		</div>
 	)}
 </section>

@@ -26,7 +26,9 @@ const CARTRIDGE = [
 		shape-rendering="crispEdges"
 		aria-hidden="true"
 	>
-		{Object.entries(spritePaths(CARTRIDGE)).map(([ink, d]) => <path class={ink} d={d} />)}
+		{Object.entries(spritePaths(CARTRIDGE)).map(([ink, d]) => (
+			<path class={ink} d={d} />
+		))}
 	</svg>
 	<div class="label"><slot /></div>
 </div>

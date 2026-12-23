@@ -14,10 +14,17 @@ const parts = heading.split(/(?<=.\/)/);
 
 <main id="main-content" class="app-layout" data-back-url={Astro.url.pathname}>
 	<h1 class="pixel-title">
-		{parts.map((part, i) => <>{i > 0 && <wbr />}{part}</>)}
+		{parts.map((part, i) => (
+			<>
+				{i > 0 && <wbr />}
+				{part}
+			</>
+		))}
 	</h1>
 	{(description || Astro.slots.has("description")) && (
-		<p class="description"><slot name="description">{description}</slot></p>
+		<p class="description">
+			<slot name="description">{description}</slot>
+		</p>
 	)}
 	<slot />
 </main>

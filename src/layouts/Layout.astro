@@ -103,8 +103,16 @@ const formattedTitle =
 			<meta name="theme-color" content={themeColor} />
 		) : (
 			<>
-				<meta name="theme-color" content={themeColor.light} media="(prefers-color-scheme: light)" />
-				<meta name="theme-color" content={themeColor.dark} media="(prefers-color-scheme: dark)" />
+				<meta
+					name="theme-color"
+					content={themeColor.light}
+					media="(prefers-color-scheme: light)"
+				/>
+				<meta
+					name="theme-color"
+					content={themeColor.dark}
+					media="(prefers-color-scheme: dark)"
+				/>
 			</>
 		)}
 		<meta name="color-scheme" content={colorScheme}>
@@ -125,13 +133,24 @@ const formattedTitle =
 		<meta property="og:title" content={formattedTitle}>
 		<meta property="og:url" content={canonicalURL}>
 		<meta property="og:image" content={image || SITE.image}>
-		{imageWidth && imageHeight && (  <>    <meta property="og:image:width" content={String(imageWidth)} />    <meta property="og:image:height" content={String(imageHeight)} />  </>)}
+		{imageWidth && imageHeight && (
+			<>
+				<meta property="og:image:width" content={String(imageWidth)} />
+				<meta property="og:image:height" content={String(imageHeight)} />
+			</>
+		)}
 		<meta property="og:image:alt" content={imageAlt || SITE.imageAlt}>
 		<meta property="og:description" content={metaDescription}>
 		<meta property="og:site_name" content={SITE.title}>
 		<meta property="og:type" content={ogType || "website"}>
 		<meta property="og:locale" content="en_GB">
-		{ogType === "profile" && (  <>    <meta property="profile:first_name" content={AUTHOR.firstName} />    <meta property="profile:last_name" content={AUTHOR.lastName} />    <meta property="profile:username" content={AUTHOR.username} />  </>)}
+		{ogType === "profile" && (
+			<>
+				<meta property="profile:first_name" content={AUTHOR.firstName} />
+				<meta property="profile:last_name" content={AUTHOR.lastName} />
+				<meta property="profile:username" content={AUTHOR.username} />
+			</>
+		)}
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content={formattedTitle}>
 		<meta name="twitter:description" content={metaDescription}>
@@ -144,7 +163,9 @@ const formattedTitle =
 			title="sirlisko blog"
 			href={BLOG_FEED}
 		>
-		{Object.values(AUTHOR.profiles).map((profile) => <link rel="me" href={profile} />)}
+		{Object.values(AUTHOR.profiles).map((profile) => (
+			<link rel="me" href={profile} />
+		))}
 		<link rel="webmention" href={WEBMENTION_ENDPOINT}>
 		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 		<link rel="preconnect" href={analyticsOrigin}>

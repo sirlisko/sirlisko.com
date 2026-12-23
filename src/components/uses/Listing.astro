@@ -15,7 +15,9 @@ const { items, inventory } = Astro.props;
 	{items.map((item) => (
 		<li>
 			<span class="cat">{item.category.toLowerCase()}</span>
-			<span class="apps"><AppNames apps={item.apps} /></span>
+			<span class="apps">
+				<AppNames apps={item.apps} />
+			</span>
 			{item.note && <span class="comment">{item.note}</span>}
 		</li>
 	))}

@@ -61,7 +61,12 @@ const face = spritePaths(frightened ? SCARED : EYES);
 >
 	<path d={body.b} fill={color} />
 	{FEET.map((rows) => (
-		<path class="feet" d={spritePaths(rows).b} fill={color} transform="translate(0 12)" />
+		<path
+			class="feet"
+			d={spritePaths(rows).b}
+			fill={color}
+			transform="translate(0 12)"
+		/>
 	))}
 	{Object.entries(face).map(([ink, d]) => <path class={ink} d={d} />)}
 </svg>

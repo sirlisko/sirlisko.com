@@ -60,9 +60,7 @@ const updated = formatMonth(USES_LAST_UPDATED);
 			{EXITS.map((exit, i) => (
 				<>
 					{i > 0 && ", "}
-					<a href={exit.url}>
-						{exit.name}
-					</a>
+					<a href={exit.url}>{exit.name}</a>
 				</>
 			))}.
 		</p>

@@ -18,11 +18,17 @@ const { name, parts, current } = Astro.props;
 	<ol>
 		{parts.map(({ url, title }, i) => (
 			<li>
-				<span class="number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+				<span class="number" aria-hidden="true">
+					{String(i + 1).padStart(2, "0")}
+				</span>
 				{url === current ? (
-					<span class="menu-cursor current" aria-current="page">{title}</span>
+					<span class="menu-cursor current" aria-current="page">
+						{title}
+					</span>
 				) : (
-					<a href={url} class="menu-cursor">{title}</a>
+					<a href={url} class="menu-cursor">
+						{title}
+					</a>
 				)}
 			</li>
 		))}

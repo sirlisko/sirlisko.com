@@ -30,8 +30,10 @@ const href = `mailto:${BLOG.replyTo}?subject=${encodeURIComponent(`Re: ${title}`
 					target="_blank"
 					rel="noopener noreferrer"
 					class="menu-cursor"
-					data-track="suggest-edit">Suggest an edit</a
+					data-track="suggest-edit"
 				>
+					Suggest an edit
+				</a>
 			</li>
 		)}
 	</ul>
@@ -88,7 +90,7 @@ a.menu-cursor {
 
 /* Pointing at or tabbing to the other choice moves the cursor there. */
 ul:has(a:is(:hover, :focus-visible))
-[data-hover]:not(:hover, :focus-visible)::before {
+	[data-hover]:not(:hover, :focus-visible)::before {
 	content: none;
 }
 
