@@ -9,13 +9,15 @@ interface Props {
 	project: Project;
 	/** A CRT-framed screenshot on top instead of a thumbnail on the side. */
 	big?: boolean;
+	/** A big one that fills a whole row, its text beside the screenshot. */
+	lead?: boolean;
 	retired?: boolean;
 	eager?: boolean;
 	/** The first big screenshot is the page's largest paint. */
 	priority?: boolean;
 }
 
-const { project: p, big, retired, eager, priority } = Astro.props;
+const { project: p, big, lead, retired, eager, priority } = Astro.props;
 const { href, extra } = projectLinks(p.links);
 const sprite = "icon" in p ? await pixelIcon(p.icon) : undefined;
 const [tagline, detail] = p.description;
@@ -35,7 +37,7 @@ if ("screenshot" in p && !loadScreen) {
 const screen = loadScreen && (await loadScreen()).default;
 ---
 
-<li class:list={["project", { big, retired }]}>
+<li class:list={["project", { big, lead, retired }]}>
 	<a
 		class="shot"
 		href={href}
@@ -54,7 +56,7 @@ const screen = loadScreen && (await loadScreen()).default;
 				fallbackFormat="webp"
 				widths={[640, 1280]}
 				sizes={big
-					? "(max-width: 670px) calc(100vw - 68px), (max-width: 1010px) calc(50vw - 60px), 320px"
+					? `(max-width: 670px) calc(100vw - 68px), (max-width: 1010px) calc(50vw - 60px), ${lead ? 690 : 320}px`
 					: "112px"}
 				alt=""
 				loading={eager ? "eager" : "lazy"}
@@ -113,6 +115,17 @@ const screen = loadScreen && (await loadScreen()).default;
 
 .big {
 	display: block;
+}
+
+/* Three columns fit from here, so the screenshot takes two and the text the third. */
+@media (min-width: 1012px) {
+	.lead {
+		display: grid;
+		grid-column: 1 / -1;
+		grid-template-columns: 2fr 1fr;
+		gap: 2rem;
+		align-items: center;
+	}
 }
 
 a {
