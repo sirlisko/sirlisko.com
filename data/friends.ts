@@ -19,7 +19,7 @@ export const friends: Friend[] = [
 		note: "Friend & source of inspiration",
 	},
 	{
-		initials: "RAI",
+		initials: "RBZ",
 		url: "https://raibaz.it",
 		score: 650300,
 		note: "Good taste & recommendations",
