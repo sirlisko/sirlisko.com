@@ -2,6 +2,7 @@
 title: Managing Default Code Editors on macOS
 description: A simple bash script to quickly switch default file associations when jumping between code editors like VSCode, Cursor, and Windsurf.
 pubDatetime: 2025-08-13
+modDatetime: 2026-12-23
 tags:
   - dev
 ---
@@ -27,9 +28,9 @@ Here's the script I created to handle editor switching:
 ```bash
 #!/bin/bash
 
-# Replace this with your verified editor bundle ID
-# CURSOR_ID="com.todesktop.230313mzl4w4u92"  # Cursor
-# VSCODE_ID="com.microsoft.VSCode"           # VSCode
+# Uncomment the editor you want
+# EDITOR_ID="com.todesktop.230313mzl4w4u92"  # Cursor
+# EDITOR_ID="com.microsoft.VSCode"           # VSCode
 EDITOR_ID="com.exafunction.windsurf"         # Windsurf
 
 # Array of file extensions
@@ -111,7 +112,7 @@ mdls -name kMDItemCFBundleIdentifier -r /Applications/Windsurf.app
 
 ## Making It Flexible
 
-To make the script more flexible, I keep the bundle IDs for different editors commented out at the top. When I want to switch editors, I just uncomment the one I want and update the `EDITOR_ID` variable.
+To make the script more flexible, I keep the bundle IDs for different editors commented out at the top. When I want to switch editors, I just uncomment the one I want and comment out the other.
 
 You could also make it more sophisticated with command-line arguments:
 
