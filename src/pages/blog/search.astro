@@ -134,6 +134,12 @@ document.addEventListener("astro:page-load", initSearch);
 		box-shadow: 6px 6px 0 var(--pea);
 	}
 
+	/* Pagefind fades it to 20%, too faint to read. */
+	input::placeholder {
+		color: var(--muted-foreground);
+		opacity: 1;
+	}
+
 	input:focus-visible {
 		outline: 3px dashed var(--accent);
 		outline-offset: 6px;
