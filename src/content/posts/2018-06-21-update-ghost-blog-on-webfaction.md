@@ -28,6 +28,6 @@ We still have a little hassle to resolve, most likely when you are going to run 
     Message: The path /home/{yourUser}/ is not readable by other users on the system.
     This can cause issues with the CLI, please either make this directory readable by others or install node and Ghost-CLI in another location.
 
-The problem here is that we don't have permission to write in the home nor in the `webapps` folder, so the easiest way to get around this problem is to use the flag `--no-setup-linux-user`.
+The problem here is that Ghost-CLI wants the home folder to be readable by other users, because by default it runs Ghost with its own Linux user. The easiest way to get around this problem is to use the flag `--no-setup-linux-user`, which skips this check.
 
 That should be enough, if our blog is getting down after this update it'd be enough running `ghost start --no-setup-linux-user` to have it up and 🚀.
