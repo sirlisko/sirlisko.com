@@ -2,6 +2,7 @@
 title: "Accessibility in React Native: Beyond the Checklist"
 description: Practical approaches to building accessible React Native apps, from screen readers and font scaling to testing with VoiceOver and Accessibility Inspector.
 pubDatetime: 2026-04-07
+modDatetime: 2026-12-23
 tags:
   - dev
   - react-native
@@ -72,7 +73,7 @@ Where we use this:
 
 When a screen transition happens, the screen reader's focus should move to the new content. When a modal opens, focus should be trapped inside it. When an error appears, the screen reader should announce it. React Native's accessibility APIs handle some of this automatically with navigation libraries, but custom transitions and modals need explicit focus management.
 
-We added `accessibilityLabel` to navigation elements and ensured that error states were announced:
+We added `accessibilityLabel` to navigation elements and gave error states the `alert` role. On iOS this is not enough on its own, more on that [below](#form-error-announcements):
 
 ```typescript
 <View
@@ -144,11 +145,11 @@ Apple's Human Interface Guidelines recommend a minimum touch target of 44x44 poi
 
 ### Flat Lists and Accessibility
 
-`FlatList` and `ScrollView` create interesting challenges for screen readers. Items that scroll off-screen are still in the accessibility tree by default. For long lists, this means the screen reader announces dozens or hundreds of items. We used `accessibilityElementsHidden` on items that were far from the visible area.
+`FlatList` and `ScrollView` create interesting challenges for screen readers. Items that scroll off-screen are still in the accessibility tree by default. For long lists, this means the screen reader announces dozens or hundreds of items. We used `accessibilityElementsHidden` on items that were far from the visible area. Be careful with this: a hidden item can't be reached by swiping, so it has to be visible to the screen reader again before the user gets there.
 
 ### Images Without Alt Text
 
-Every `<Image>` component should have either an `accessibilityLabel` (if it conveys information) or `accessible={false}` (if it's decorative). This is the most common accessibility violation, and the easiest to fix.
+Every `<Image>` component should have either `accessible` and an `accessibilityLabel` (if it conveys information) or `accessible={false}` (if it's decorative). The label alone is not enough, because images can't be focused by default. This is the most common accessibility violation, and the easiest to fix.
 
 ### Form Error Announcements
 
