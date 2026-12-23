@@ -71,6 +71,7 @@ document.addEventListener("astro:page-load", () => {
 	transition: opacity 2s ease;
 	white-space: nowrap;
 	margin: 0;
+	text-align: center;
 
 	p {
 		margin: 0;
@@ -93,13 +94,14 @@ document.addEventListener("astro:page-load", () => {
 	}
 }
 .heart {
-	background: url(/images/heart.webp);
+	/* 9×8 sprite, so sizes stay multiples of that. */
+	background: url(/images/heart.svg);
 	background-size: contain;
 	display: inline-block;
-	height: 45px;
+	height: 40px;
 	margin-right: 0.5rem;
 	transition: opacity 0.5s ease;
-	width: 50px;
+	width: 45px;
 }
 .one-up {
 	position: absolute;

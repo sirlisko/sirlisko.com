@@ -242,15 +242,20 @@ h1 {
 	background: var(--map-level);
 }
 
+/* The road stops at the castle gates rather than running behind its towers. */
+.levels li:nth-last-child(2)::before {
+	height: calc(100% + 2.5rem - var(--node) / 2 - 4px);
+}
+
 /* The last level is a castle, as worlds end in one. */
 .castle {
 	border: 0;
 	border-radius: 0;
 	background: none;
 
+	/* Bigger than a node, so its pixels match the trees'. */
 	:global(svg) {
-		width: 100%;
-		height: auto;
+		margin: -4px;
 	}
 }
 

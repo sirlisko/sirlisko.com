@@ -56,6 +56,20 @@ import Layout from "../layouts/Layout.astro";
 </Layout>
 
 <style>
+/* The face in the NES palette. */
+body.dark {
+	--face-hair: #402000;
+	--face-fuzz: #402000;
+	--face-brow: #7c3800;
+	--face-shade: #c84c0c;
+	--face-warm: #e07020;
+	--face-skin: var(--nes-orange);
+	--face-light: #fcbc7c;
+	--face-frame: #101820;
+	--face-lens: #182838;
+	--face-glint: var(--nes-blue);
+}
+
 .cart {
 	max-width: 1080px;
 	margin: 0 auto;

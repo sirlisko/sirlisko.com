@@ -1,4 +1,7 @@
 ---
+import Car from "./Car.astro";
+import Palms from "./Palms.astro";
+
 interface Props {
 	years: number;
 	words: number;
@@ -38,6 +41,8 @@ const number = new Intl.NumberFormat("en-GB");
 			</div>
 		</div>
 	</div>
+	<Palms />
+	<Car />
 </section>
 
 <style>
@@ -49,10 +54,38 @@ const number = new Intl.NumberFormat("en-GB");
 	--sand-dark: #e8c078;
 	--road: #787878;
 	--road-dark: #686868;
+	--line: #fff;
+	--palm: #208830;
+	--palm-light: #60c848;
+	--trunk: #b87838;
+	--trunk-dark: #885020;
+	/* Where .scenery's sea meets the ground. */
+	--horizon: 61.28%;
 	position: relative;
 	height: clamp(280px, 40svh, 360px);
 	overflow: hidden;
 	background: linear-gradient(to bottom, var(--sky-top), var(--sky) 55%);
+
+	/* The same coast after dark, under the stars. */
+	@media (prefers-color-scheme: dark) {
+		--sky-top: #04041c;
+		--sky: #482068;
+		--sea: #0c1040;
+		--sand: #584c70;
+		--sand-dark: #483e60;
+		--kerb: #b01020;
+		--road: #34343c;
+		--road-dark: #2a2a32;
+		--line: #b8b8c8;
+		--palm: #143c30;
+		--palm-light: #205844;
+		--trunk: #4c3440;
+		--trunk-dark: #382430;
+		background:
+			radial-gradient(#fff 1px, transparent 1.5px) 20px 12px / 170px 90px,
+			radial-gradient(#b8b8f0 1px, transparent 1.5px) 95px 60px / 130px 110px,
+			linear-gradient(to bottom, var(--sky-top), var(--sky) 55%);
+	}
 }
 
 .hud {
@@ -162,7 +195,7 @@ h1 {
 	inset-inline: 46.83%;
 	background-image: repeating-linear-gradient(
 		var(--kerb) 0 40px,
-		#fff 40px 80px
+		var(--line) 40px 80px
 	);
 }
 
@@ -177,7 +210,7 @@ h1 {
 .line {
 	inset-inline: 49.9%;
 	background-image: repeating-linear-gradient(
-		#fff 0 40px,
+		var(--line) 0 40px,
 		transparent 40px 80px
 	);
 }

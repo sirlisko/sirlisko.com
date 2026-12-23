@@ -1,13 +1,14 @@
 ---
 import type { Section } from "../../../data/now";
+import Ghost from "./Ghost.astro";
 
 // Blinky, Pinky, Inky, Clyde, then a frightened ghost.
 const GHOSTS = [
-	{ body: "#ff3b30", label: "#ff5a52", pupils: true },
-	{ body: "#ffb8ff", label: "#ffb8ff", pupils: true },
-	{ body: "#00e5ff", label: "#00e5ff", pupils: true },
-	{ body: "#ffb852", label: "#ffb852", pupils: true },
-	{ body: "#2121de", label: "#8c8cff", pupils: false },
+	{ body: "#ff3b30", label: "#ff5a52", frightened: false },
+	{ body: "#ffb8ff", label: "#ffb8ff", frightened: false },
+	{ body: "#00e5ff", label: "#00e5ff", frightened: false },
+	{ body: "#ffb852", label: "#ffb852", frightened: false },
+	{ body: "#2121de", label: "#8c8cff", frightened: true },
 ] as const;
 
 interface Props {
@@ -22,20 +23,7 @@ const ghost = GHOSTS[index % GHOSTS.length] ?? GHOSTS[0];
 
 <section class="maze" style={`--label: ${ghost.label}`}>
 	<div class="section-head">
-		<svg class="ghost" viewBox="0 0 20 24" aria-hidden="true">
-			<path
-				d="M10 0 Q20 0 20 10 L20 24 L15 18 L10 24 L5 18 L0 24 L0 10 Q0 0 10 0Z"
-				fill={ghost.body}
-			/>
-			<circle cx="6.5" cy="9" r="2.5" fill="#fff" />
-			<circle cx="13.5" cy="9" r="2.5" fill="#fff" />
-			{ghost.pupils && (
-				<>
-					<circle cx="7.5" cy="9.5" r="1.2" fill="#2121de" />
-					<circle cx="14.5" cy="9.5" r="1.2" fill="#2121de" />
-				</>
-			)}
-		</svg>
+		<Ghost color={ghost.body} frightened={ghost.frightened} />
 		<p class="label">{s.label}</p>
 	</div>
 	<h2>{s.title}</h2>
@@ -65,19 +53,6 @@ const ghost = GHOSTS[index % GHOSTS.length] ?? GHOSTS[0];
 	display: flex;
 	align-items: center;
 	gap: 14px;
-}
-
-.ghost {
-	width: 24px;
-	height: 28px;
-	flex-shrink: 0;
-	animation: ghost-float 3s ease-in-out infinite;
-}
-
-@keyframes ghost-float {
-	50% {
-		transform: translateY(-4px);
-	}
 }
 
 .label {

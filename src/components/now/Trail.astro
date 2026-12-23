@@ -1,12 +1,61 @@
+---
+import { spritePaths } from "../../lib/spriteGrid";
+
+// The top half of each frame; the bottom one mirrors it.
+const HALF_OPEN = [
+	".....yyyy.....",
+	"...yyyyyyyy...",
+	"..yyyyyyyyyy..",
+	".yyyyyyyyyyyy.",
+	".yyyyyyyyyyyy.",
+	"yyyyyyyyyyy...",
+	"yyyyyyyy......",
+];
+const WIDE_OPEN = [
+	".....yyyy.....",
+	"...yyyyyyyy...",
+	"..yyyyyyyyy...",
+	".yyyyyyyyy....",
+	".yyyyyyy......",
+	"yyyyyyy.......",
+	"yyyyy.........",
+];
+const CLOSED = [...HALF_OPEN.slice(0, 5), "yyyyyyyyyyyyyy", "yyyyyyyyyyyyyy"];
+// Side by side, as a sprite sheet the chomp slides through.
+const FRAMES = [HALF_OPEN, WIDE_OPEN, HALF_OPEN, CLOSED].map((top) => [
+	...top,
+	...top.toReversed(),
+]);
+const sheet = HALF_OPEN.concat(HALF_OPEN).map((_, y) =>
+	FRAMES.map((frame) => frame[y]).join(""),
+);
+
+const POWER = [
+	"..pppp..",
+	".pppppp.",
+	...Array(4).fill("pppppppp"),
+	".pppppp.",
+	"..pppp..",
+];
+---
+
 <div class="trail" data-trail>
 	<button
 		class="pacman"
 		type="button"
 		aria-label="Eat the dots"
 		data-trail-pacman
-	></button>
+	>
+		<svg viewBox="0 0 14 14" shape-rendering="crispEdges" aria-hidden="true">
+			<path class="chomp" d={spritePaths(sheet).y} />
+		</svg>
+	</button>
 	<span class="pellets" aria-hidden="true"></span>
-	<span class="power" aria-hidden="true" data-trail-power></span>
+	<span class="power" aria-hidden="true" data-trail-power>
+		<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">
+			<path d={spritePaths(POWER).p} />
+		</svg>
+	</span>
 </div>
 
 <script>
@@ -56,7 +105,6 @@ document.addEventListener("astro:page-load", () => {
 	border: 0;
 	background: none;
 	cursor: pointer;
-	overflow: hidden;
 	border-radius: 50%;
 	transform: translateX(var(--eat));
 
@@ -65,50 +113,34 @@ document.addEventListener("astro:page-load", () => {
 		outline-offset: 3px;
 	}
 
-	&::before,
-	&::after {
-		content: "";
-		position: absolute;
-		left: 0;
-		width: 100%;
-		height: 50%;
-		background: var(--pac-yellow);
-	}
-
-	&::before {
-		top: 0;
-		transform-origin: center bottom;
-		animation: jaw-top 0.35s ease-in-out alternate infinite;
-	}
-
-	&::after {
-		bottom: 0;
-		transform-origin: center top;
-		animation: jaw-bottom 0.35s ease-in-out alternate infinite;
+	svg {
+		display: block;
+		overflow: hidden;
 	}
 }
 
-@keyframes jaw-top {
-	to {
-		transform: rotate(-30deg);
-	}
+.chomp {
+	fill: var(--pac-yellow);
+	animation: chomp 0.4s steps(4) infinite;
 }
 
-@keyframes jaw-bottom {
+@keyframes chomp {
 	to {
-		transform: rotate(30deg);
+		translate: -56px 0;
 	}
 }
 
 .pellets {
 	flex: 1;
 	height: 12px;
-	background-image: radial-gradient(
-		circle,
-		var(--pac-pellet) 3px,
-		transparent 3.5px
-	);
-	background-size: 28px 12px;
+	background:
+		linear-gradient(
+			90deg,
+			transparent 12px,
+			var(--pac-pellet) 12px 16px,
+			transparent 16px
+		)
+		0 4px / 28px 4px repeat-x;
 	/* Offset by the gap between the pacman's centre and the first pellet's leading edge. */
 	clip-path: inset(0 0 0 max(0px, var(--eat) - 23px));
 }
@@ -117,8 +149,11 @@ document.addEventListener("astro:page-load", () => {
 	flex-shrink: 0;
 	width: 16px;
 	height: 16px;
-	border-radius: 50%;
-	background: var(--pac-pellet);
+
+	svg {
+		display: block;
+		fill: var(--pac-pellet);
+	}
 
 	[data-state="cleared"] & {
 		visibility: hidden;

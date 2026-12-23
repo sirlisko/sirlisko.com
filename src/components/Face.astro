@@ -1,22 +1,25 @@
 ---
-import { Image, type LocalImageProps } from "astro:assets";
-import me_face from "../images/me.webp";
+import type { HTMLAttributes } from "astro/types";
+import FaceSprite from "../images/face.svg";
 
-// Distributed, since a plain Omit flattens the widths-or-densities union Image's props are built from.
-type WithoutSource<T> = T extends unknown ? Omit<T, "src" | "alt"> : never;
-
-type Props = WithoutSource<LocalImageProps> & {
+interface Props extends HTMLAttributes<"svg"> {
 	alt?: string;
-};
+}
 
-const { alt = "", class: className, ...rest } = Astro.props;
+const { alt, class: className, ...rest } = Astro.props;
+// Decorative by default, as the file itself says.
+const label = alt && {
+	role: "img" as const,
+	"aria-label": alt,
+	"aria-hidden": undefined,
+};
 ---
 
-<!-- Every page's face shares this name, so it morphs from one page to the next. -->
-<Image
-	src={me_face}
-	alt={alt}
+<!-- Every page's face shares this name, so it morphs from one page to the next.
+     A 21×30 sprite: size it in multiples of that to keep its pixels square. -->
+<FaceSprite
 	class:list={["face-img", className]}
 	transition:name="face"
+	{...label || {}}
 	{...rest}
 />

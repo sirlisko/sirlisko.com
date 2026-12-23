@@ -14,6 +14,16 @@
 	--pea: #8bac0f;
 	--pixel-shadow: #306230;
 	--led: #c8231b;
+	--face-hair: #0f380f;
+	--face-fuzz: #0f380f;
+	--face-brow: #306230;
+	--face-shade: #306230;
+	--face-warm: #8bac0f;
+	--face-skin: #8bac0f;
+	--face-light: #b3c665;
+	--face-frame: #0f380f;
+	--face-lens: #0f380f;
+	--face-glint: #8bac0f;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -29,5 +39,15 @@
 		--pea: #306230;
 		--pixel-shadow: #0b1a09;
 		--led: #e0392f;
+		--face-hair: #0b1a09;
+		--face-fuzz: #0b1a09;
+		--face-brow: #306230;
+		--face-shade: #5c8a1f;
+		--face-warm: #5c8a1f;
+		--face-skin: #9bbc0f;
+		--face-light: #d3dfb0;
+		--face-frame: #061005;
+		--face-lens: #061005;
+		--face-glint: #9bbc0f;
 	}
 }

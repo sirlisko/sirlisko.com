@@ -5,6 +5,7 @@
 		class="switch"
 		aria-label="Lamp"
 		aria-pressed="true"
+		data-switch
 		data-lamp
 		data-track="lamp"
 	>
@@ -126,14 +127,3 @@
 	}
 }
 </style>
-
-<script>
-import { initLamp } from "../lib/lamp";
-
-let cleanup: (() => void) | undefined;
-
-document.addEventListener("astro:page-load", () => {
-	cleanup?.();
-	cleanup = initLamp(document);
-});
-</script>

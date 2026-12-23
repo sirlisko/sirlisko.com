@@ -10,6 +10,8 @@ interface Props {
 }
 
 const { title, projects, big = false, retired = false } = Astro.props;
+// In rows of three, a first one that takes a row of its own leaves no orphan at the end.
+const lead = big && projects.length % 3 === 1;
 ---
 
 <section>
@@ -19,6 +21,7 @@ const { title, projects, big = false, retired = false } = Astro.props;
 			<Project
 				project={project}
 				big={big}
+				lead={lead && i === 0}
 				retired={retired}
 				eager={big && i < 3}
 				priority={big && i === 0}
