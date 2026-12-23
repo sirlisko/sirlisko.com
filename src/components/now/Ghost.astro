@@ -1,0 +1,105 @@
+---
+import { spritePaths } from "../../lib/spriteGrid";
+
+interface Props {
+	color: string;
+	/** Blue, with the wobbly mouth, as after a power pellet. */
+	frightened?: boolean;
+}
+
+const { color, frightened = false } = Astro.props;
+
+const BODY = [
+	".....bbbb.....",
+	"...bbbbbbbb...",
+	"..bbbbbbbbbb..",
+	".bbbbbbbbbbbb.",
+	".bbbbbbbbbbbb.",
+	".bbbbbbbbbbbb.",
+	...Array(6).fill("bbbbbbbbbbbbbb"),
+];
+const EYES = [
+	"..............",
+	"..............",
+	"..............",
+	"....ww....ww..",
+	"...wwww..wwww.",
+	"...wwpp..wwpp.",
+	"...wwpp..wwpp.",
+	"....ww....ww..",
+];
+const SCARED = [
+	"..............",
+	"..............",
+	"..............",
+	"..............",
+	"..............",
+	"....ff..ff....",
+	"....ff..ff....",
+	"..............",
+	"..............",
+	"..ff..ff..ff..",
+	".f..ff..ff..f.",
+];
+// The skirt's two frames, on the sprite's last two rows.
+const FEET = [
+	["bb.bbb..bbb.bb", "b...bb..bb...b"],
+	["bbbb.bbbb.bbbb", ".bb...bb...bb."],
+];
+
+const body = spritePaths(BODY);
+const face = spritePaths(frightened ? SCARED : EYES);
+---
+
+<svg
+	class="ghost"
+	viewBox="0 0 14 14"
+	width="28"
+	height="28"
+	shape-rendering="crispEdges"
+	aria-hidden="true"
+>
+	<path d={body.b} fill={color} />
+	{FEET.map((rows) => (
+		<path class="feet" d={spritePaths(rows).b} fill={color} transform="translate(0 12)" />
+	))}
+	{Object.entries(face).map(([ink, d]) => <path class={ink} d={d} />)}
+</svg>
+
+<style>
+.ghost {
+	flex-shrink: 0;
+}
+
+.w {
+	fill: #fff;
+}
+
+.p {
+	fill: var(--pac-maze);
+}
+
+.f {
+	fill: var(--pac-pellet);
+}
+
+.feet {
+	animation: shuffle 0.8s steps(1) infinite;
+
+	/* Half a cycle apart, so one frame shows while the other hides. */
+	& + & {
+		opacity: 0;
+		animation-delay: -0.4s;
+	}
+}
+
+@keyframes shuffle {
+	0% {
+		opacity: 1;
+	}
+
+	50% {
+		opacity: 0;
+	}
+}
+</style>
