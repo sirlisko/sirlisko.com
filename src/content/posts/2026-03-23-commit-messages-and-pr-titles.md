@@ -168,7 +168,7 @@ My workflow: commit freely while coding. Rough messages, frequent commits. When 
 git rebase -i main
 ```
 
-Then I reorder, squash, and reword into a clean narrative. The key operations you'll use most:
+Then I reorder, squash, and reword into a clean narrative. The clean commits help the reviewer, then they become one on merge. The key operations you'll use most:
 
 - `pick` — keep as-is
 - `squash` (or `s`) — combine with the previous commit, prompting for a new message
