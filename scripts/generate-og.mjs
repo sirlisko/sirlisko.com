@@ -117,8 +117,7 @@ p { margin: 0; font: 400 34px/1.4 "IBM Plex Mono"; opacity: 0.9; }
 .site { font: 400 20px "Press Start 2P"; color: ${accent}; }
 .pellets {
 	height: 16px;
-	background-image: radial-gradient(circle, var(--pac-pellet) 5px, transparent 5.5px);
-	background-size: 40px 16px;
+	background: linear-gradient(90deg, transparent 16px, var(--pac-pellet) 16px 24px, transparent 24px) 0 4px / 40px 8px repeat-x;
 }
 .chequered {
 	height: 24px;
