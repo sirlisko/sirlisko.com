@@ -254,6 +254,12 @@
 			padding: 0.5rem;
 			border: 1px solid var(--border);
 			text-align: start;
+
+			/* Wide tables would push the page sideways on small phones. */
+			@media (max-width: 400px) {
+				padding-inline: 0.25rem;
+				hyphens: auto;
+			}
 		}
 
 		th {
