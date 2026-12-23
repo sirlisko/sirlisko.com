@@ -101,7 +101,7 @@ h1 {
 	color: var(--red);
 
 	@media (prefers-reduced-motion: no-preference) {
-		animation: blink 1.2s steps(1) infinite;
+		animation: dim 1.2s steps(1) infinite;
 	}
 
 	@media (max-width: 600px) {
@@ -210,7 +210,8 @@ li:nth-child(3n + 3) .rank {
 	}
 }
 
-@keyframes blink {
+/* Not "blink": keyframes are global, so the shared one would win and hide the title. */
+@keyframes dim {
 	50% {
 		opacity: 0.25;
 	}
