@@ -2,7 +2,7 @@
 title: Commit Messages & PR Titles
 description: A practical guide to writing clearer commits and PRs. What I arrived at after almost two decades of questioning whether I was doing it right.
 pubDatetime: 2026-03-23
-modDatetime: 2026-10-28
+modDatetime: 2026-12-23
 tags:
   - dev
   - git
@@ -240,13 +240,18 @@ npx husky init
 echo 'npx --no -- commitlint --edit "$1"' > .husky/commit-msg
 ```
 
+`husky init` also adds a `pre-commit` hook that runs `npm test`. If you don't want to run the tests on every commit, change it or delete it.
+
 Create `commitlint.config.js`:
 
 ```js
 module.exports = {
   extends: ["@commitlint/config-conventional"],
+  rules: { "subject-max-length": [2, "always", 50] },
 };
 ```
+
+The preset allows 100 characters for the whole first line, so the extra rule keeps the subject at 50.
 
 Now every commit gets validated before it's created. Fail fast, fix fast.
 
@@ -267,16 +272,16 @@ git config --global commit.template ~/.gitmessage
 
 Once you've settled on a convention, document it where people will actually find it: in the repo. Here's a ready-to-paste `CONTRIBUTING.md` section:
 
-```markdown
+````markdown
 ## Commit Messages
 
 We follow [Conventional Commits](https://www.conventionalcommits.org/).
 
 ### Format
 
-\`\`\`
+```
 <type>(<scope>): <subject>
-\`\`\`
+```
 
 ### Types
 
@@ -303,14 +308,14 @@ Use one of: `auth`, `api`, `ui`, `db`, `hooks`, `validation`, `state`, `types`
 
 ### Example
 
-\`\`\`
+```
 feat(auth): add two-factor authentication
 
 Implemented TOTP-based 2FA to reduce account compromise risk.
 Users can generate backup codes on initial setup.
 
 Closes #234
-\`\`\`
+```
 
 ## Pull Requests
 
@@ -318,7 +323,7 @@ Closes #234
 - Body uses past tense (what you did)
 - Link related issues
 - Add tests for new features
-```
+````
 
 Adjust the scopes list to match your project. That's the one section where copy-paste won't cut it.
 
@@ -327,7 +332,7 @@ Adjust the scopes list to match your project. That's the one section where copy-
 One side benefit of consistent commit messages: you can auto-generate changelogs from your history.
 
 ```bash
-npm install --save-dev conventional-changelog-cli
+npm install --save-dev conventional-changelog conventional-changelog-angular
 npx conventional-changelog -p angular -i CHANGELOG.md -s
 ```
 
