@@ -44,7 +44,7 @@ I have a completion problem, which here worked in my favour. I went very deep in
 
 ## The story
 
-No spoilers. It's completely out there, in the way you'd expect from Kojima and wouldn't have it any other way.
+No spoilers. It's completely out there, in the way you'd expect from Kojima and I wouldn't have it any other way.
 
 ## Music
 

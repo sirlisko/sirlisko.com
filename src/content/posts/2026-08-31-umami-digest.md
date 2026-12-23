@@ -15,7 +15,7 @@ This is the story of how I got there, and of [umami-digest](https://github.com/s
 
 ## From Umami to Plausible and back
 
-I actually tried [Umami](https://umami.is/) ages ago, but back then it felt too barebone, so I moved to [Plausible](https://plausible.io/) instead. I paid for their hosted plan for a couple of years, then switched to the free, self-hosted community edition on a VPS.
+I actually tried [Umami](https://umami.is/) ages ago, but back then it felt too bare-bones, so I moved to [Plausible](https://plausible.io/) instead. I paid for their hosted plan for a couple of years, then switched to the free, self-hosted community edition on a VPS.
 
 Eventually I came back to Umami, about two years ago. In the meantime it had grown a lot, shipping two major versions and becoming a genuinely solid open source project. It's exactly what I want from analytics: simple, no frills, does its job. Plausible is fine too, but self-hosting it is more involved, even just on the database side (yes, _ClickHouse_, I am looking at you).
 

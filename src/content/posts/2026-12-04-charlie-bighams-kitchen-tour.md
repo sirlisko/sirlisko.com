@@ -12,7 +12,7 @@ Today I visited the kitchen of _Charlie Bigham's_, a company that makes high-end
 
 ![Outside Charlie Bigham's kitchen in north-west London](./images/charlie-bighams-kitchen-tour/outside.jpeg)
 
-They have donated food to the charity before. I remember a big bag of cheese sauce, about 5 kg. Forgive me if I sound too Italian, but when I see a 5 kg bag of cheese sauce, I raise at least one eyebrow. Instead, it was very good, even though they had thrown it away. We used it more than once, we even froze it, and it stayed good.
+They have donated food to the charity before. I remember a big bag of cheese sauce, about 5 kg. Forgive me if I sound too Italian, but when I see a 5 kg bag of cheese sauce, I raise at least one eyebrow. But it was very good, even though they had thrown it away. We used it more than once, we even froze it, and it stayed good.
 
 ## The visit
 

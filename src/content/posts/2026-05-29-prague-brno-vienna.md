@@ -97,7 +97,7 @@ I also went in fully expecting to be unimpressed by pasta outside Italy, and end
 
 ![Sachertorte, at Café Sacher](./images/prague-brno-vienna/vienna-sachertorte.jpeg)
 
-We also visited a couple of churches, including _Karlskirche_, if only to admire the maestose dome fresco. I was happy to learn it's dedicated to San Carlo Borromeo, who was born on Lake Maggiore, not far from where I grew up, a small, unexpected bit of home in the middle of Vienna.
+We also visited a couple of churches, including _Karlskirche_, if only to admire the majestic dome fresco. I was happy to learn it's dedicated to San Carlo Borromeo, who was born on Lake Maggiore, not far from where I grew up, a small, unexpected bit of home in the middle of Vienna.
 
 ![Karlskirche, from outside](./images/prague-brno-vienna/vienna-karlskirche-outside.jpeg)
 
@@ -111,7 +111,7 @@ We also visited a couple of churches, including _Karlskirche_, if only to admire
 
 **Best food discovery**: Viennese cuisine in general, an outcome I genuinely did not see coming.
 
-We all left keen to go back, and given how well the three cities strung together on this route, I'd recommend it without hesitation, just maybe not in winter.
+We both left keen to go back, and given how well the three cities strung together on this route, I'd recommend it without hesitation, just maybe not in winter.
 
 [^1]: These are David Černý's _Babies_. What looks like a blank face is actually meant to be a barcode, Černý's comment on society's relationship with technology.
 

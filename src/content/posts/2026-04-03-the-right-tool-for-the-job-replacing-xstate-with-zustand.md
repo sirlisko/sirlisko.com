@@ -15,7 +15,7 @@ _This post is part of [A Year Building a React Native App with Expo](/blog/a-yea
 
 ## Introduction
 
-[XState](https://stately.ai/docs/xstate) is a fantastic library. Finite state machines are a powerful abstraction for modelling complex, stateful systems: login flows with retries and timeouts, multi-step wizards with branching paths, real-time collaboration protocols. When the problem genuinely has discrete states and guarded transitions, XState makes the impossible states impossible.
+[XState](https://stately.ai/docs/xstate) is a fantastic library. Finite state machines are a powerful abstraction for modelling complex, stateful systems: login flows with retries and timeouts, multi-step wizards with branching paths, real-time collaboration protocols. When the problem genuinely has discrete states and guarded transitions, XState makes impossible states impossible.
 
 But not every problem needs a state machine.
 

@@ -35,7 +35,7 @@ The main event was a two-day boat trip on Cheow Lan Lake, the reservoir formed b
 
 ![Khao Sok National Park](./images/south-east-asia-2026-part-1/khao-sok-natural-reserve.jpeg)
 
-Khao Sok isn't a place with a lot to it beyond the naturale reserve itself, but as a first stop, relaxing into the jungle before the rest of the trip, I'd recommend it without hesitation.
+Khao Sok isn't a place with a lot to it beyond the nature reserve itself, but as a first stop, relaxing into the jungle before the rest of the trip, I'd recommend it without hesitation.
 
 ## The long way to Penang
 
@@ -47,7 +47,7 @@ Georgetown itself is pleasant to just wander. Being UNESCO-listed means the low-
 
 Everyone talks about Malaysia as a temple of food, a genuine mix of cultures, the Chinese-Malaysian influence especially. We arrived in the evening. Through cooking at [FoodCycle](https://sirlisko.com/blog/one-year-at-foodcycle) back in London, I'd met someone whose mother is from Penang, and he'd given me a full list of what to eat and where. I can confirm it lived up to the reputation, especially one Chinese restaurant where we ordered far too much on our first day and I left rolling rather than walking.
 
-One of his recommendations was _cendol_, shaved ice (like if it were a kebab) drenched in coconut milk and palm sugar syrup, topped with sweet red beans and pandan (which gives it a distinctive green colour) rice flour jelly. It doesn't photograph well but it's genuinely delicious, and Penang Road is supposedly home to one of the most legendary stalls for it. Pandan turned out to be the flavour of this entire trip, and I'm a particular fan of it mixed with coconut milk.
+One of his recommendations was _cendol_, shaved ice (shaved like a kebab) drenched in coconut milk and palm sugar syrup, topped with sweet red beans and pandan (which gives it a distinctive green colour) rice flour jelly. It doesn't photograph well but it's genuinely delicious, and Penang Road is supposedly home to one of the most legendary stalls for it. Pandan turned out to be the flavour of this entire trip, and I'm a particular fan of it mixed with coconut milk.
 
 ![Cendol, an iconic Penang dessert](./images/south-east-asia-2026-part-1/penand-dessert-cendol.jpeg)
 
@@ -137,7 +137,7 @@ Food-wise, Ubud was where I finally had proper, house-made tempeh, especially go
 
 From Bali we flew to Java and this leg turned into a proper endurance test. The flight was delayed, so we only landed in Surabaya around seven in the evening, and by half eleven, midnight, a driver was already picking us up for Mount Bromo. We reached the first checkpoint around three in the morning, switched to jeeps, and got up to the viewpoint by around five, freezing at close to 2,300 metres.
 
-It was, without exaggeration, one of the best things I saw on the entire trip. Not so much the sunrise itself, though that was lovely too, but the volcano: still-active fumaroles venting steam, an incredibly scenic setting all around. We waited until the sun was properly up, then continued by jeep down into the main crater basin and up to the rim of the active cone itself, a strong smell of sulphur and a proper look down into it. Getting there alone, crossing that huge, caldera floor, was worth the trip on its own.
+It was, without exaggeration, one of the best things I saw on the entire trip. Not so much the sunrise itself, though that was lovely too, but the volcano: still-active fumaroles venting steam, an incredibly scenic setting all around. We waited until the sun was properly up, then continued by jeep down into the main crater basin and up to the rim of the active cone itself, a strong smell of sulphur and a proper look down into it. Getting there alone, crossing that huge caldera floor, was worth the trip on its own.
 
 ![Sunrise at Mount Bromo](./images/south-east-asia-2026-part-1/java-mount-bromo.jpeg)
 
@@ -209,7 +209,7 @@ Between the rain most evenings and how little time we actually had left, we didn
 
 **Best hike**: Penang Hill. Mostly forced on us by the funicular closure, but genuinely satisfying, intense, and one of the highlights of the whole trip. Ana might disagree.
 
-**Best nature**: Mount Bromo, unbeatable. Ijen and its blue flame crater was meant to be part of the same leg, but it was closed while we were there over some kind of dispute with the operating company, the explanations we got varied depending on who we asked.
+**Best nature**: Mount Bromo, unbeatable. Ijen and its blue flame crater were meant to be part of the same leg, but they were closed while we were there over some kind of dispute with the operating company, the explanations we got varied depending on who we asked.
 
 **Best flavour**: pandan, specifically with coconut milk, and in an infused drink we had in Penang.
 

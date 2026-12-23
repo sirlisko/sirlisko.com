@@ -33,7 +33,7 @@ The original format doesn't include them, but I personally like to add a few ext
 
 When I start a new project, I love beginning with the documentation. Before writing the first line of code, I want to think through the decisions and write them down. It forces clarity. It forces you to articulate _why_ you're choosing TypeScript over JavaScript, why GraphQL over REST, why this architecture over that one.
 
-I did exactly this for a [code challenge](https://github.com/sirlisko/martian-robots-simulator/tree/main/docs/adr) I built some time ago. Even for a relatively small project, I documented decisions about the tech stack, testing framework, code structure, and CI setup. Some might say it was overkill for a code challenge, but who hired me told me they loved it. Every choice was traceable, every trade-off was explicit.
+I did exactly this for a [code challenge](https://github.com/sirlisko/martian-robots-simulator/tree/main/docs/adr) I built some time ago. Even for a relatively small project, I documented decisions about the tech stack, testing framework, code structure, and CI setup. Some might say it was overkill for a code challenge, but the people who hired me told me they loved it. Every choice was traceable, every trade-off was explicit.
 
 The key insight is that ADRs capture the **"why"**, not just the "what". Code tells you what the system does. Comments (sometimes) tell you how. But ADRs tell you _why_ it does it that way. That "why" is the first thing that gets lost as time passes and people move on.
 

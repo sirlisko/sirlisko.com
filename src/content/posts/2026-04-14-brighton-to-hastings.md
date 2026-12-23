@@ -106,17 +106,17 @@ We pushed on through Bexhill to Hastings without stopping.
 
 ### Hastings
 
-Hastings was a good surprise. Lively, a bit rough around the edges in an appealing way, with a proper old town. We stayed in the St Leonard's end where there were plenty of pubs and fewer tourists. That evening we found a sunday roast. After more than 70 kilometres on the legs, it was the best nut roast I have ever eaten. Not sure if that context had something to do with it.
+Hastings was a good surprise. Lively, a bit rough around the edges in an appealing way, with a proper old town. We stayed in the St Leonards end where there were plenty of pubs and fewer tourists. That evening we found a Sunday roast. After more than 70 kilometres on the legs, it was the best nut roast I have ever eaten. Not sure if that context had something to do with it.
 
 The next morning we walked the hill above Hastings before catching the train back.
 
-![View over Hastings from the hill above St Leonard's, the morning after](./images/seven_sisters/hasting-from-above.jpeg)
+![View over Hastings from the hill above St Leonards, the morning after](./images/seven_sisters/hasting-from-above.jpeg)
 
-We visited the Fishermen's Museum down on the stade, found a small shark stranded on the beach,[^3] and I lost my mind entirely over a patch of woodland absolutely carpeted in wild garlic. I spend considerable effort tracking down wild garlic in London. Down there it was growing in quintal.
+We visited the Fishermen's Museum down on the stade, found a small shark stranded on the beach,[^3] and I lost my mind entirely over a patch of woodland absolutely carpeted in wild garlic. I spend considerable effort tracking down wild garlic in London. Down there it was growing by the ton.
 
 ## Final Thoughts
 
-If you have three days, do the whole route. But if you only have one, go from Seaford to Eastbourne. Take the train to Seaford, walk the Seven Sisters, finish in Eastbourne. That's the best section by a long distance and it's entirely doable in a day. The first and third days have their moments, but they're more a connection rather than destinations.
+If you have three days, do the whole route. But if you only have one, go from Seaford to Eastbourne. Take the train to Seaford, walk the Seven Sisters, finish in Eastbourne. That's the best section by a long distance and it's entirely doable in a day. The first and third days have their moments, but they're more connections than destinations.
 
 Brighton is always worth a stop. Hastings exceeded my expectations. Both deserve at least a night.
 

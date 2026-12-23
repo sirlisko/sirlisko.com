@@ -26,7 +26,7 @@ The new one is inspired by a character sheet from tabletop role-playing games li
 
 ![The new resume as a character sheet, split diagonally: the light theme on white paper in the top left, the dark theme on blue graph paper in the bottom right](./images/autumn-cleaning/resume-after.jpeg)
 
-Technically is a tabletop game and not a video game. But it’s another big passion of mine, and I wanted to pay it the same respect.
+Technically it's a tabletop game and not a video game. But it’s another big passion of mine, and I wanted to pay it the same respect.
 
 ## One page, one game
 

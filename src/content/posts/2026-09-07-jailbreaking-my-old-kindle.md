@@ -16,7 +16,7 @@ One of the suggested fixes was to install a new firmware version. After I did th
 
 Eventually, after a lot of back and forth, I managed to get a refund, even though the device was out of warranty. Amazon couldn't explain what had gone wrong, so they agreed to it.
 
-Without a connection, one of my favorite features, syncing across devices, stopped working. The Kindle still worked as a basic e-reader: I could drag books onto it manually over USB. But all the online features were gone, and there's not much you can do about that once you're inside Amazon's walled garden.
+Without a connection, one of my favourite features, syncing across devices, stopped working. The Kindle still worked as a basic e-reader: I could drag books onto it manually over USB. But all the online features were gone, and there's not much you can do about that once you're inside Amazon's walled garden.
 
 ## Considering another e-reader
 

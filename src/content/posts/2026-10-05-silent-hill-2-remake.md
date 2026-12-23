@@ -8,7 +8,7 @@ ogImage: "./images/silent-hill-2-remake/cover.jpg"
 replyPrompt: "Which Silent Hill game scared you the most?"
 ---
 
-I've always been a big fan of Silent Hill, or better, of its lore, especially the first two games. More than twenty years ago I used to watch my cousin play the first one. I never really played games like this myself, Resident Evil included. I liked them, but as a kid they made me too anxious to play. Watching someone else play them, though, always fascinated me.[^1]
+I've always been a big fan of Silent Hill, or rather, of its lore, especially the first two games. More than twenty years ago I used to watch my cousin play the first one. I never really played games like this myself, Resident Evil included. I liked them, but as a kid they made me too anxious to play. Watching someone else play them, though, always fascinated me.[^1]
 
 ![Silent Hill 2 remake key art: James walking into the fog, with Mary's face above the title](./images/silent-hill-2-remake/cover.jpg)
 

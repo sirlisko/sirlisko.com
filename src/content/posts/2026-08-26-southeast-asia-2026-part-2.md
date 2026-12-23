@@ -141,7 +141,7 @@ I also visited the old royal palace, decent but nothing remarkable, and _Wat Xie
 
 Getting relevant, up-to-date information for travelling in Laos is genuinely hard: prices have jumped recently, and a lot of what's written online is already out of date. There's a new Chinese-built high-speed rail line connecting the main cities, comfortable and reasonably priced, but tickets are limited online. The official site wanted a local phone number I didn't have, so I ended up booking through a third-party site instead, without any real confirmation I'd actually get a seat until the day itself.
 
-Everyone I'd met recommended the viewpoint near Vang Vieng, so instead of another full day I'd planned in Luang Prabang, I found a train that let me stop off, do the hike, and still make an evening connection onward, adding a stop over in Vang Vieng to my journey to Vientiane.
+Everyone I'd met recommended the viewpoint near Vang Vieng, so instead of another full day I'd planned in Luang Prabang, I found a train that let me stop off, do the hike, and still make an evening connection onward, adding a stopover in Vang Vieng to my journey to Vientiane.
 
 Arriving into the valley by train is dramatic, limestone mountains closing in around a tiny town. Not having much else to do, I decided, not entirely wisely, to walk from the station to the viewpoint on foot, backpack and all, under full sun the whole way. By the time I got there I was drenched and questioning my choices. The ticket office kindly held onto my bag while I started the climb in sandals, despite having proper shoes with me. Parts of the trail were easy, other parts were genuinely tough, made worse by mud left over from the previous day's rain, not ideal footwear for that.
 
