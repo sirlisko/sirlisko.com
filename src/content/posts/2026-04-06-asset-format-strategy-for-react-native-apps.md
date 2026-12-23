@@ -151,7 +151,7 @@ In our app, this breaks down to roughly 70 WebP images, 50 SVG vectors, and 12 L
 
 ## Converting Existing Assets
 
-When we formalised this strategy, the app already had a mix of formats. Converting was straightforward with two CLI tools.
+When we formalised this strategy, the app already had a mix of formats. Converting was straightforward with three CLI tools.
 
 ### PNG/JPEG to WebP
 
