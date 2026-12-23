@@ -1,0 +1,118 @@
+---
+import { spritePaths } from "../../lib/spriteGrid";
+
+const PALM = [
+	"....ggg..ggg....",
+	"..gggggggggggg..",
+	".gglggggggglggg.",
+	"gggg.gggggg.gggg",
+	"gg..gglggggg..gg",
+	"g..ggg.tu.ggg..g",
+	"...gg..tu..gg...",
+	"...g...tu...g...",
+	...Array(7).fill([".......tu.......", ".......uu......."]).flat(),
+	"......ttuu......",
+	"......tttu......",
+];
+const palm = Object.entries(spritePaths(PALM));
+
+// Seconds one takes from the horizon to the camera, at the speed of the road's stripes.
+const TRIP = 8;
+const PALMS = [
+	{ side: "left", rest: 0.8 },
+	{ side: "right", rest: 0.6 },
+	{ side: "left", rest: 0.4 },
+	{ side: "right", rest: 0.3 },
+	{ side: "left", rest: 0.2 },
+	{ side: "right", rest: 0.15 },
+];
+---
+
+{/* Super Scaler trees: one sprite each, scaled up from the vanishing point. */}
+<div class="palms" aria-hidden="true">
+	{PALMS.map(({ side, rest }, i) => (
+		<svg
+			aria-hidden="true"
+			class={side}
+			viewBox={`0 0 16 ${PALM.length}`}
+			shape-rendering="crispEdges"
+			style={`--rest: ${rest}; --delay: ${(-i * TRIP) / PALMS.length}s; --trip: ${TRIP}s`}
+		>
+			{palm.map(([ink, d]) => <path class={ink} d={d} />)}
+		</svg>
+	))}
+</div>
+
+<style>
+/* A point on the horizon, straight ahead. */
+.palms {
+	position: absolute;
+	top: var(--horizon);
+	left: 50%;
+}
+
+/* Laid out as if right by the camera; scaling toward the point above sends them down the road. */
+svg {
+	--x: 420px;
+	--foot: 135px;
+	position: absolute;
+	bottom: calc(-1 * var(--foot));
+	left: var(--x);
+	width: 128px;
+	transform-origin: calc(-1 * var(--x)) calc(100% - var(--foot));
+	scale: var(--rest);
+
+	&.left {
+		left: calc(-1 * var(--x) - 128px);
+		transform-origin: calc(100% + var(--x)) calc(100% - var(--foot));
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		animation: approach var(--trip) var(--delay) linear infinite;
+	}
+}
+
+.g {
+	fill: var(--palm);
+}
+
+.l {
+	fill: var(--palm-light);
+}
+
+.t {
+	fill: var(--trunk);
+}
+
+.u {
+	fill: var(--trunk-dark);
+}
+
+/* One over the distance, sampled where the curve bends. */
+@keyframes approach {
+	0% {
+		scale: 0.111;
+	}
+	30% {
+		scale: 0.153;
+	}
+	55% {
+		scale: 0.222;
+	}
+	70% {
+		scale: 0.304;
+	}
+	80% {
+		scale: 0.403;
+	}
+	88% {
+		scale: 0.548;
+	}
+	94% {
+		scale: 0.747;
+	}
+	100% {
+		scale: 1.176;
+	}
+}
+</style>

@@ -1,0 +1,100 @@
+---
+import { spritePaths } from "../../lib/spriteGrid";
+
+const CAR = [
+	".........hhh........yyyy........",
+	"........hhhhh......yyyyyy.......",
+	"........hhhhh......yyyyyy.......",
+	".....kkkhhhhhkkkkkkyyyyyykkk....",
+	"....kbbbshhhsbbbbbbyyyyyybbbk...",
+	"...krrrrrrrrrrrrrrrrrrrrrrrrk...",
+	"..krrrrrrrrrrrrrrrrrrrrrrrrrrk..",
+	".krrrrrrrrrrrrrrrrrrrrrrrrrrrrk.",
+	"krrrrrrrrrrrrrrrrrrrrrrrrrrrrrrk",
+	"kddddddddddddddddddddddddddddddk",
+	"kdkttttkttttkkkkkkkkttttkttttkdk",
+	"kdkttttkttttkkwwwwkkttttkttttkdk",
+	"krrrrrrrrrrrrrwwwwrrrrrrrrrrrrrk",
+	"kddddddddddddddddddddddddddddddk",
+	"kkkkkkkkgkgkkkkkkkkkkgkgkkkkkkkk",
+	"kkkkkkk..................kkkkkkk",
+	"kkkkkkk..................kkkkkkk",
+	".kkkkk....................kkkkk.",
+];
+---
+
+<svg
+	class="car"
+	viewBox={`0 0 32 ${CAR.length}`}
+	shape-rendering="crispEdges"
+	aria-hidden="true"
+>
+	{Object.entries(spritePaths(CAR)).map(([ink, d]) => <path class={ink} d={d} />)}
+</svg>
+
+<style>
+/* 32 pixels wide, so every size is a multiple of that. */
+.car {
+	--tail: #f85800;
+	position: absolute;
+	bottom: 6px;
+	left: calc(50% - 48px);
+	z-index: 1;
+	width: 96px;
+
+	@media (min-width: 640px) {
+		left: calc(50% - 64px);
+		width: 128px;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		animation: rumble 0.4s steps(2) infinite;
+	}
+}
+
+.r {
+	fill: #e00000;
+}
+
+.d {
+	fill: #980000;
+}
+
+.k {
+	fill: #101010;
+}
+
+.t {
+	fill: var(--tail);
+}
+
+.h {
+	fill: #583010;
+}
+
+.y {
+	fill: #f8d060;
+}
+
+.s {
+	fill: #f0a868;
+}
+
+.b {
+	fill: #88c8f8;
+}
+
+.g {
+	fill: #a8a8a8;
+}
+
+.w {
+	fill: #fff;
+}
+
+@keyframes rumble {
+	to {
+		translate: 0 2px;
+	}
+}
+</style>

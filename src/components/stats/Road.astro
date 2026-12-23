@@ -1,4 +1,7 @@
 ---
+import Car from "./Car.astro";
+import Palms from "./Palms.astro";
+
 interface Props {
 	years: number;
 	words: number;
@@ -38,6 +41,8 @@ const number = new Intl.NumberFormat("en-GB");
 			</div>
 		</div>
 	</div>
+	<Palms />
+	<Car />
 </section>
 
 <style>
@@ -49,6 +54,13 @@ const number = new Intl.NumberFormat("en-GB");
 	--sand-dark: #e8c078;
 	--road: #787878;
 	--road-dark: #686868;
+	--line: #fff;
+	--palm: #208830;
+	--palm-light: #60c848;
+	--trunk: #b87838;
+	--trunk-dark: #885020;
+	/* Where .scenery's sea meets the ground. */
+	--horizon: 61.28%;
 	position: relative;
 	height: clamp(280px, 40svh, 360px);
 	overflow: hidden;
@@ -162,7 +174,7 @@ h1 {
 	inset-inline: 46.83%;
 	background-image: repeating-linear-gradient(
 		var(--kerb) 0 40px,
-		#fff 40px 80px
+		var(--line) 40px 80px
 	);
 }
 
@@ -177,7 +189,7 @@ h1 {
 .line {
 	inset-inline: 49.9%;
 	background-image: repeating-linear-gradient(
-		#fff 0 40px,
+		var(--line) 0 40px,
 		transparent 40px 80px
 	);
 }
