@@ -50,7 +50,11 @@ export async function GET() {
 				title: post.data.title,
 				description: post.data.description,
 				pubDate: sortDate(post.data),
-				content: feedHtml(html, SITE_URL, screenshot(post)),
+				content: feedHtml(
+					html,
+					`${SITE_URL}${postUrl(post)}`,
+					screenshot(post),
+				),
 				enclosure: { ...(await enclosure(post)), length: 0 },
 			};
 		}),

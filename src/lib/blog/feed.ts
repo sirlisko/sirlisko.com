@@ -22,8 +22,11 @@ export const pickCandidate = (srcset: string): string | undefined =>
 				Math.abs(b.width - FEED_IMAGE_WIDTH),
 		)[0]?.url;
 
-const absolute = (url: string, origin: string) =>
-	url.startsWith("/") ? `${origin}${url}` : url;
+// Footnotes point within the post itself, so they work in a reader as they are.
+const absolute = (url: string, base: string) =>
+	!url || url.startsWith("#") || URL.canParse(url)
+		? url
+		: new URL(url, base).href;
 
 // Maps and diagrams only work on the page: maps need Leaflet, and diagrams are
 // inline SVG themed by the page's CSS. The feed gets a screenshot of each one,
@@ -36,11 +39,11 @@ const isVisual = (attribs: Record<string, string>) =>
 /**
  * A rendered post, cleaned up for feed readers: maps and diagrams become their
  * screenshots, numbered from 1 in page order, or are dropped if there is none,
- * and every link and image needs the full URL.
+ * and every link and image gets its full URL, resolved against the post's own.
  */
 export const feedHtml = (
 	html: string,
-	origin: string,
+	url: string,
 	screenshot: (n: number) => string | undefined = () => undefined,
 ): string => {
 	let visuals = 0;
@@ -60,12 +63,12 @@ export const feedHtml = (
 				tagName,
 				attribs: {
 					...attribs,
-					src: absolute((srcset && pickCandidate(srcset)) || src, origin),
+					src: absolute((srcset && pickCandidate(srcset)) || src, url),
 				},
 			}),
 			a: (tagName, { href = "", ...attribs }) => ({
 				tagName,
-				attribs: { ...attribs, href: absolute(href, origin) },
+				attribs: { ...attribs, href: absolute(href, url) },
 			}),
 			"*": (tagName, attribs) => {
 				const src = isVisual(attribs) && screenshot(++visuals);
@@ -73,7 +76,7 @@ export const feedHtml = (
 					? {
 							tagName: "img",
 							attribs: {
-								src: absolute(src, origin),
+								src: absolute(src, url),
 								alt: attribs.class === "pele-diagram" ? "Diagram" : "Map",
 							},
 						}
