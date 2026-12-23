@@ -17,7 +17,7 @@ Most of the itinerary was Ana's work, a rough plan she put together before we le
 
 Here's roughly how it all connected, one leg at a time.
 
-<div data-route-map='[{"name":"Bangkok","lat":13.7563,"lng":100.5018},{"name":"Surat Thani","lat":9.1382,"lng":99.3215,"mode":"train","label":"right"},{"name":"Khao Sok","lat":8.9202,"lng":98.8347,"mode":"bus","label":"left"},{"name":"Georgetown, Penang","lat":5.4141,"lng":100.3288,"mode":"bus","label":"left"},{"name":"Cameron Highlands","lat":4.4726,"lng":101.3776,"mode":"bus","label":"right"},{"name":"Kuala Lumpur","lat":3.1390,"lng":101.6869,"mode":"bus","label":"bottom"},{"name":"Ubud, Bali","lat":-8.5069,"lng":115.2625,"mode":"flight","label":"right"},{"name":"Surabaya","lat":-7.2575,"lng":112.7521,"mode":"flight"},{"name":"Mount Bromo","lat":-7.9425,"lng":112.9530,"mode":"bus","label":"bottom"},{"name":"Surabaya","lat":-7.2575,"lng":112.7521,"mode":"bus"},{"name":"Yogyakarta","lat":-7.7956,"lng":110.3695,"mode":"train","label":"left"},{"name":"Jakarta","lat":-6.2088,"lng":106.8456,"mode":"train"},{"name":"Bangkok","lat":13.7563,"lng":100.5018,"mode":"flight"}]' style="height:420px" class="not-prose my-6 rounded-lg overflow-hidden"></div>
+<div data-route-map='[{"name":"Bangkok","lat":13.7563,"lng":100.5018},{"name":"Surat Thani","lat":9.1382,"lng":99.3215,"mode":"train","label":"right"},{"name":"Khao Sok","lat":8.9202,"lng":98.8347,"mode":"bus","label":"left"},{"name":"George Town, Penang","lat":5.4141,"lng":100.3288,"mode":"bus","label":"left"},{"name":"Cameron Highlands","lat":4.4726,"lng":101.3776,"mode":"bus","label":"right"},{"name":"Kuala Lumpur","lat":3.1390,"lng":101.6869,"mode":"bus","label":"bottom"},{"name":"Ubud, Bali","lat":-8.5069,"lng":115.2625,"mode":"flight","label":"right"},{"name":"Surabaya","lat":-7.2575,"lng":112.7521,"mode":"flight"},{"name":"Mount Bromo","lat":-7.9425,"lng":112.9530,"mode":"bus","label":"bottom"},{"name":"Surabaya","lat":-7.2575,"lng":112.7521,"mode":"bus"},{"name":"Yogyakarta","lat":-7.7956,"lng":110.3695,"mode":"train","label":"left"},{"name":"Jakarta","lat":-6.2088,"lng":106.8456,"mode":"train"},{"name":"Bangkok","lat":13.7563,"lng":100.5018,"mode":"flight"}]' style="height:420px" class="not-prose my-6 rounded-lg overflow-hidden"></div>
 
 ## Bangkok to Khao Sok, by night train
 
@@ -39,11 +39,11 @@ Khao Sok isn't a place with a lot to it beyond the nature reserve itself, but as
 
 ## The long way to Penang
 
-Next on the list was Penang, and we had two ways of getting there: fly out of Phuket, or go overland by minivan. Phuket used to be a great destination, a former Portuguese colony with real character, but from what I'd read it's been worn down by mass tourism to the point where a lot of its famous beaches are either overcrowded or off-limits for swimming. Combined with the monsoon sitting right over that side of the country, passing through there for two rushed photos of a beach we couldn't enjoy didn't seem worth it. We went overland instead.
+Next on the list was Penang, and we had two ways of getting there: fly out of Phuket, or go overland by minivan. Phuket used to be a great destination, an old trading port with Portuguese influences and real character, but from what I'd read it's been worn down by mass tourism to the point where a lot of its famous beaches are either overcrowded or off-limits for swimming. Combined with the monsoon sitting right over that side of the country, passing through there for two rushed photos of a beach we couldn't enjoy didn't seem worth it. We went overland instead.
 
-It took about 15 hours split across three separate minivans, leaving in the dark at half five in the morning and arriving, accounting for the hour's time difference, at nine that evening in Georgetown. It went better than expected: there was always something to look at out the window, and honestly I'd take 15 hours overland over a 5-hour flight most days.
+It took about 15 hours split across three separate minivans, leaving in the dark at half five in the morning and arriving, accounting for the hour's time difference, at nine that evening in George Town. It went better than expected: there was always something to look at out the window, and honestly I'd take 15 hours overland over a 5-hour flight most days.
 
-Georgetown itself is pleasant to just wander. Being UNESCO-listed means the low-rise heritage buildings can't be torn down or radically altered, so despite the tourist crowds it still feels well kept and charming. Food prices were a little higher than I expected for the region, though there are still plenty of stalls doing proper cheap street food. We also did a free walking tour with a guide who fed us local snacks and drinks along the way and delivered an unreasonable number of dad jokes and jokes with a double meaning, genuinely, don't skip it.
+George Town itself is pleasant to just wander. Being UNESCO-listed means the low-rise heritage buildings can't be torn down or radically altered, so despite the tourist crowds it still feels well kept and charming. Food prices were a little higher than I expected for the region, though there are still plenty of stalls doing proper cheap street food. We also did a free walking tour with a guide who fed us local snacks and drinks along the way and delivered an unreasonable number of dad jokes and jokes with a double meaning, genuinely, don't skip it.
 
 Everyone talks about Malaysia as a temple of food, a genuine mix of cultures, the Chinese-Malaysian influence especially. We arrived in the evening. Through cooking at [FoodCycle](https://sirlisko.com/blog/one-year-at-foodcycle) back in London, I'd met someone whose mother is from Penang, and he'd given me a full list of what to eat and where. I can confirm it lived up to the reputation, especially one Chinese restaurant where we ordered far too much on our first day and I left rolling rather than walking.
 
@@ -71,11 +71,11 @@ Coming down we tried the Heritage Trail anyway, the one we'd been told was close
 | -------- | --------- | -------- |
 | 11.35 km | 832 m     | ~4 hours |
 
-From there we visited Kek Lok Si Temple, the largest Chinese temple in Penang and the largest Buddhist temple in Malaysia, which was visible from partway up the hill, home to a huge Buddha statue and a stunning pagoda, worth the stop and worth spending some time there.
+From there we visited Kek Lok Si Temple, the largest Chinese temple in Penang and the largest Buddhist temple in Malaysia, which was visible from partway up the hill, home to a huge statue of _Guan Yin_ and a stunning pagoda, worth the stop and worth spending some time there.
 
 ![Kek Lok Si Temple near Penang Hill](./images/south-east-asia-2026-part-1/penang-chinese-temple.jpeg)
 
-We also saw the Blue Mansion, the building behind Georgetown's UNESCO listing.[^4] Honestly the building itself didn't blow me away, but the guided tour was worthwhile for the history of the man who built it and the story of the city around it.
+We also saw the Blue Mansion, the building behind George Town's UNESCO listing.[^4] Honestly the building itself didn't blow me away, but the guided tour was worthwhile for the history of the man who built it and the story of the city around it.
 
 ## Cameron Highlands: tea, strawberries, and mixed feelings
 
@@ -113,7 +113,7 @@ We also stopped at the city's central forest park, directly under the KL Tower, 
 
 ## Bali: Ubud, rice paddies, and Galungan
 
-From KL we flew to Bali and spent three nights in Ubud, visiting a handful of temples in the surrounding area. Purely by chance, we were there right as Galungan was beginning, one of the island's most significant celebrations, held over several weeks and marked by decorated bamboo poles called _penjor_ lining every street, and small offerings of flowers, rice, and coins left outside homes and shops.[^5]
+From KL we flew to Bali and spent three nights in Ubud, visiting a handful of temples in the surrounding area. Purely by chance, we were there right as Galungan was beginning, one of the island's most significant celebrations, held over ten days and marked by decorated bamboo poles called _penjor_ lining every street, and small offerings of flowers, rice, and coins left outside homes and shops.[^5]
 
 ![Penjor poles decorating the streets for Galungan](./images/south-east-asia-2026-part-1/bali-penjor-pole.jpeg)
 

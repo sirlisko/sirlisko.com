@@ -54,4 +54,4 @@ Final Fantasy is dead. Long live Final Fantasy.
 
 [^1]: Persona 5 is very long and has a lot of dialogue, and by the time I finished it I had little energy left for another big RPG.
 
-[^2]: Final Fantasy XV had a crossover with Monster Hunter World that added a Behemoth fight to that game. For me, it's still the best version of that fight in either game.
+[^2]: Final Fantasy XIV had a crossover with Monster Hunter World that added a Behemoth fight to that game. For me, it's still the best version of that fight in either game.

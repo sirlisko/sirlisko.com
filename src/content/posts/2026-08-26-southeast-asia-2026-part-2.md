@@ -171,7 +171,7 @@ The last temple I saw was _Wat Si Saket_, the oldest surviving temple in Vientia
 
 Overall, though, Vientiane is skippable if you're short on time. Luang Prabang is a much prettier city, and while Vientiane has some interesting stops, there isn't a lot else making it unmissable.
 
-I got to the station early for the border crossing back into Thailand. The train left on time but stopped for about an hour right after the border for checks, and once we got moving again the beds in our compartments had already been made. It was a pleasant ride, although a bit too cold, and a smaller carriage than the train I'd taken up from Bangkok weeks earlier. I got into Bangkok early, around 7am, and spent a while just finding somewhere to leave my backpack for the day.
+I got to the station early for the border crossing back into Thailand. The train left on time but stopped for about an hour right after the border for checks, and once we got moving again the beds in our compartments had already been made. It was a pleasant ride, although a bit too cold, and a smaller carriage than the train I'd taken up from Bangkok about ten days earlier. I got into Bangkok early, around 7am, and spent a while just finding somewhere to leave my backpack for the day.
 
 Since it was a Sunday, I went to one of the huge weekend markets, touristy, but with a genuinely interesting art section near the back, and picked up a few gifts along the way. From there I went back to Chinatown for lunch, since Ana had wanted to buy some beads there and we hadn't had time together earlier in the trip. Chinatown's market is an experience in itself, unfamiliar food everywhere and incredibly packed.
 

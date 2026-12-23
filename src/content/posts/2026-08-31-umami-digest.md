@@ -33,11 +33,11 @@ But I wanted something more portable that I could set up once and forget about. 
 
 ## Why not GitHub Actions
 
-My first idea was to run it as a scheduled GitHub Action. Simple, free, no extra infrastructure. Except free repositories throttle cron-triggered Actions: if there's no other activity on the repo for 60 days, the scheduled workflow just stops running. That's the opposite of what I wanted. I needed something that, once configured, would keep running without me having to think about it.
+My first idea was to run it as a scheduled GitHub Action. Simple, free, no extra infrastructure. Except GitHub turns off cron-triggered Actions in public repositories: if there's no other activity on the repo for 60 days, the scheduled workflow just stops running. That's the opposite of what I wanted. I needed something that, once configured, would keep running without me having to think about it.
 
 ## What I ended up building
 
-I settled on two services with generous free tiers: a [Cloudflare Worker](https://developers.cloudflare.com/workers/) for the cron trigger and logic, and [Resend](https://resend.com/) to send the email, around 1000 free emails a month if I recall correctly, which I already use for _Coolify_.
+I settled on two services with generous free tiers: a [Cloudflare Worker](https://developers.cloudflare.com/workers/) for the cron trigger and logic, and [Resend](https://resend.com/) to send the email, with 3,000 free emails a month, which I already use for _Coolify_.
 
 umami-digest is the result: a small Cloudflare Worker, inspired by umami-alerts, that queries your Umami instance and emails you a summary. You point it at your Umami domain and project, choose daily, weekly, monthly, or any combination, and it takes care of the rest.
 

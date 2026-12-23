@@ -10,7 +10,7 @@ replyPrompt: "Did Death Stranding click for you, or was it too slow?"
 
 Kojima doesn't need an introduction. One of the most celebrated game directors in the industry, the reverence makes sense even from a distance.
 
-My own history with his work is patchy. I played the original Metal Gear on the Famicom, and the first Metal Gear Solid on PlayStation, though both were more than thirty years ago at this point. What I remember is Psycho Mantis. If you know, you know.[^1] That encounter is still one of the most genuinely surprising things I've seen in a video game, and it set a bar that's been hard to unsee since.
+My own history with his work is patchy. I played the original Metal Gear on the Famicom, and the first Metal Gear Solid on PlayStation, though both were decades ago at this point. What I remember is Psycho Mantis. If you know, you know.[^1] That encounter is still one of the most genuinely surprising things I've seen in a video game, and it set a bar that's been hard to unsee since.
 
 The other piece of relevant context: I played the PT demo on PS4.[^2] One hallway. Repeated again and again. I was properly scared by a corridor. Guillermo del Toro was the co-creator of the cancelled project behind it, and he's one of my favourite directors. From horror to fantasy, he's someone so visibly passionate about what he does that it comes through in everything he makes. That quality is harder to find than it sounds, especially right now when intellectual properties get sold off and sanitised at a rate that makes your head spin.
 
