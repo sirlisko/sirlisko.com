@@ -117,8 +117,14 @@ document.addEventListener("astro:page-load", initSearch);
 		background: var(--muted);
 	}
 
+	/* The header's own magnifier, at two screen pixels each. */
 	form::before {
+		top: 14px;
+		left: 14px;
+		width: 24px;
+		height: 24px;
 		background-color: var(--foreground);
+		mask-image: url("../../images/blog/search.svg");
 	}
 
 	input {
