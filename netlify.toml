@@ -74,6 +74,26 @@ from = "/feeds"
 to = "/blog/rss.xml"
 status = 301
 
+[[redirects]]
+from = "/feed.xml"
+to = "/blog/rss.xml"
+status = 301
+
+[[redirects]]
+from = "/rss"
+to = "/blog/rss.xml"
+status = 301
+
+[[redirects]]
+from = "/rss.xml"
+to = "/blog/rss.xml"
+status = 301
+
+[[redirects]]
+from = "/atom.xml"
+to = "/blog/rss.xml"
+status = 301
+
 # The light variants are gone; keep links already sent out working.
 [[redirects]]
 from = "/cv/alt.pdf"
@@ -84,6 +104,15 @@ to = "/cv/luca-lischetti-resume.pdf"
 from = "/cv/luca-lischetti-resume-full.pdf"
 to = "/cv/luca-lischetti-resume.pdf"
 force = true
+
+[[redirects]]
+from = "/cv"
+to = "/resume"
+
+# The home page is the about page.
+[[redirects]]
+from = "/about"
+to = "/"
 
 # Slash-page readers look for /colophon; the page is named after the game's ending.
 [[redirects]]
