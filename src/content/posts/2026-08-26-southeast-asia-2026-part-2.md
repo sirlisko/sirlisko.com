@@ -141,7 +141,7 @@ I also visited the old royal palace, decent but nothing remarkable, and _Wat Xie
 
 Getting relevant, up-to-date information for travelling in Laos is genuinely hard: prices have jumped recently, and a lot of what's written online is already out of date. There's a new Chinese-built high-speed rail line connecting the main cities, comfortable and reasonably priced, but tickets are limited online. The official site wanted a local phone number I didn't have, so I ended up booking through a third-party site instead, without any real confirmation I'd actually get a seat until the day itself.
 
-Everyone I'd met recommended the viewpoint near Vang Vieng, so instead of another full day I'd planned in Luang Prabang, I found a train that let me stop off, do the hike, and still make an evening connection onward, adding a stop over in Vang Vieng to my journey to Vientiane.
+Everyone I'd met recommended the viewpoint near Vang Vieng, so instead of another full day I'd planned in Luang Prabang, I found a train that let me stop off, do the hike, and still make an evening connection onward, adding a stopover in Vang Vieng to my journey to Vientiane.
 
 Arriving into the valley by train is dramatic, limestone mountains closing in around a tiny town. Not having much else to do, I decided, not entirely wisely, to walk from the station to the viewpoint on foot, backpack and all, under full sun the whole way. By the time I got there I was drenched and questioning my choices. The ticket office kindly held onto my bag while I started the climb in sandals, despite having proper shoes with me. Parts of the trail were easy, other parts were genuinely tough, made worse by mud left over from the previous day's rain, not ideal footwear for that.
 
@@ -151,11 +151,11 @@ At the top, though, I got lucky: it was just me and two French travellers, and t
 
 The way down was slippery and unpleasant, and getting back to the station meant negotiating with a handful of competing tuk-tuk drivers. I managed a decent price, and got to the station with plenty of time to spare, just as another downpour started. The whole day had gone remarkably well: the ticket, the weather holding off exactly when it needed to, all of it. The mountains in the distance at sunset, rain visible falling somewhere far off, were genuinely beautiful. The only downside was a two-hour delay caused by the storm, which had me worried about a late check-in at my hotel, though it worked out fine in the end.
 
-In Vientiane itself I took an evening walk, but didn't find much going on despite it being a weekend. There are bars and a small nightlife scene, but nothing that stuck with me. The ride from the station into town was long, the station sits well outside the centre, and going through the town's main illuminated arch by tuk-tuk after dark was a nice moment on its own.
-
 ## Vientiane, and back to Bangkok
 
-In Vientiane I started at the _COPE Centre_, a museum about landmines and unexploded ordnance left over from decades of conflict, and the prosthetics made for the people still affected by it. Genuinely moving, the testimonies and the exhibits stayed with me.[^6]
+In Vientiane I took an evening walk, but didn't find much going on despite it being a weekend. There are bars and a small nightlife scene, but nothing that stuck with me. The ride from the station into town was long, the station sits well outside the centre, and going through the town's main illuminated arch by tuk-tuk after dark was a nice moment on its own.
+
+The next day I started at the _COPE Centre_, a museum about landmines and unexploded ordnance left over from decades of conflict, and the prosthetics made for the people still affected by it. Genuinely moving, the testimonies and the exhibits stayed with me.[^6]
 
 For lunch I found a place serving proper local food: papaya salad, mushroom larb, and sticky rice, both excellent and cheap. I also tried the local coffee tradition, a cup of coffee and a cup of green tea served together with some condensed milk, drunk one after the other while people sit and talk. The owner explained it's meant as a social ritual, a reason to slow down and chat.
 
@@ -171,7 +171,7 @@ The last temple I saw was _Wat Si Saket_, the oldest surviving temple in Vientia
 
 Overall, though, Vientiane is skippable if you're short on time. Luang Prabang is a much prettier city, and while Vientiane has some interesting stops, there isn't a lot else making it unmissable.
 
-I got to the station early for the border crossing back into Thailand. The train left on time but stopped for about an hour right after the border for checks, and once we got moving again the beds in our compartments had already been made. It was a pleasant ride, although a bit too cold, and a smaller carriage than the train I'd taken up from Bangkok weeks earlier. I got into Bangkok early, around 7am, and spent a while just finding somewhere to leave my backpack for the day.
+I got to the station early for the border crossing back into Thailand. The train left on time but stopped for about an hour right after the border for checks, and once we got moving again the beds in our compartments had already been made. It was a pleasant ride, although a bit too cold, and a smaller carriage than the train I'd taken up from Bangkok about ten days earlier. I got into Bangkok early, around 7am, and spent a while just finding somewhere to leave my backpack for the day.
 
 Since it was a Sunday, I went to one of the huge weekend markets, touristy, but with a genuinely interesting art section near the back, and picked up a few gifts along the way. From there I went back to Chinatown for lunch, since Ana had wanted to buy some beads there and we hadn't had time together earlier in the trip. Chinatown's market is an experience in itself, unfamiliar food everywhere and incredibly packed.
 

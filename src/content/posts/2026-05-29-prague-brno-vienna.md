@@ -53,9 +53,9 @@ Prague is also said to be one point of a so-called _triangle of magic_, together
 
 The original plan had been Prague and then either Germany or Vienna. Ana settled on Vienna, since she'd never been, and looking at the map I noticed Brno sat conveniently on the way, well connected by train and cheap to get to. I didn't research anything about it myself, and as the Czech Republic's second city I wasn't expecting a great deal, so instead I just heavily relied on _Atlas Obscura_ and made a rough plan starting from there. It's become one of my favourite habits when travelling, it tends to surface the odd, half-forgotten spots a normal guidebook wouldn't bother with, and nearly everything below came from that list.
 
-We caught its own astronomical clock in the morning, a black monolith with three openings near its base. Every day at 11am a small glass ball drops through the mechanism and rolls out of one of the three, apparently at random, while a small crowd waits to see which one it'll be. The 11am is not a coincidence, either: during a Swedish siege in the Thirty Years' War, the Swedish general said he'd lift the siege if the city didn't fall by noon, so the citizens of Brno rang noon an hour early to trick him into leaving. It worked, and it's such a good story that the city never dropped it. To this day, the bells of Petrov Cathedral across town still ring out "noon" at 11 o'clock instead of 12, every single day.
+We caught its own astronomical clock in the morning, a black monolith with a few openings in its sides. Every day at 11am a small glass ball drops through the mechanism and rolls out of one of them, apparently at random, while a small crowd waits to see which one it'll be. The 11am is not a coincidence, either: during a Swedish siege in the Thirty Years' War, the Swedish general said he'd lift the siege if the city didn't fall by noon, so the citizens of Brno rang noon an hour early to trick him into leaving. It worked, and it's such a good story that the city never dropped it. To this day, the bells of Petrov Cathedral across town still ring out "noon" at 11 o'clock instead of 12, every single day.
 
-![Brno's astronomical clock, an obelisk with three openings](./images/prague-brno-vienna/brno-astronomical-clock.jpeg)
+![Brno's astronomical clock, an obelisk with openings in its sides](./images/prague-brno-vienna/brno-astronomical-clock.jpeg)
 
 We toured a Cold War bunker built deep under the hill by Špilberk Castle, originally meant to shelter the city's officials in the event of a nuclear strike. The tour walks you through both the bunker's own history and a good chunk of Czechoslovak history more broadly.[^4]
 
@@ -97,7 +97,7 @@ I also went in fully expecting to be unimpressed by pasta outside Italy, and end
 
 ![Sachertorte, at Café Sacher](./images/prague-brno-vienna/vienna-sachertorte.jpeg)
 
-We also visited a couple of churches, including _Karlskirche_, if only to admire the maestose dome fresco. I was happy to learn it's dedicated to San Carlo Borromeo, who was born on Lake Maggiore, not far from where I grew up, a small, unexpected bit of home in the middle of Vienna.
+We also visited a couple of churches, including _Karlskirche_, if only to admire the majestic dome fresco. I was happy to learn it's dedicated to San Carlo Borromeo, who was born on Lake Maggiore, not far from where I grew up, a small, unexpected bit of home in the middle of Vienna.
 
 ![Karlskirche, from outside](./images/prague-brno-vienna/vienna-karlskirche-outside.jpeg)
 
@@ -111,7 +111,7 @@ We also visited a couple of churches, including _Karlskirche_, if only to admire
 
 **Best food discovery**: Viennese cuisine in general, an outcome I genuinely did not see coming.
 
-We all left keen to go back, and given how well the three cities strung together on this route, I'd recommend it without hesitation, just maybe not in winter.
+We both left keen to go back, and given how well the three cities strung together on this route, I'd recommend it without hesitation, just maybe not in winter.
 
 [^1]: These are David Černý's _Babies_. What looks like a blank face is actually meant to be a barcode, Černý's comment on society's relationship with technology.
 

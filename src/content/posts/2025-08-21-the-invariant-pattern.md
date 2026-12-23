@@ -7,7 +7,7 @@ tags:
   - dev
 ---
 
-A few months ago, I joined a new client working on a _React Native_[^1] codebase. The team has a couple of pretty talented people and the codebase is interesting to explore. One pattern they use massively caught my attention: the **invariant pattern**. It's been a while since I wanted to write about this, as I started to quite like it.
+A few months ago, I joined a new client working on a _React Native_[^1] codebase. The team has a couple of pretty talented people and the codebase is interesting to explore. One pattern they use massively caught my attention: the **invariant pattern**. I've wanted to write about this for a while, as I started to quite like it.
 
 ## The Problem
 

@@ -9,7 +9,7 @@ tags:
 replyPrompt: "How do you manage your git branches?"
 ---
 
-Years ago I wrote a couple of posts with small git tricks: [how to see all the changes on a branch](/blog/git-how-to-get-all-the-changes-on-a-branch), and a [one-line command to delete all your merged branches](/blog/git-how-to-delete-all-the-merged-branches). Both were quick fixes for the same problem: I never remember branch names, and typing them out, or cleaning them up, gets tedious. This time, instead of another snippet, I built a proper tool for it: [git-branch-switcher](https://github.com/sirlisko/git-branch-switcher).
+Years ago I wrote a couple of posts with small git tricks: [how to see all the changes on a branch](/blog/git-how-to-get-all-the-changes-on-a-branch), and a [command to delete all your merged branches](/blog/git-how-to-delete-all-the-merged-branches). Both were quick fixes for the same problem: I never remember branch names, and typing them out, or cleaning them up, gets tedious. This time, instead of another snippet, I built a proper tool for it: [git-branch-switcher](https://github.com/sirlisko/git-branch-switcher).
 
 ## What it does
 

@@ -10,13 +10,13 @@ replyPrompt: "Have you jailbroken a Kindle, or moved to another e-reader?"
 
 I have a Kindle Paperwhite, 6th generation, released in 2013. My parents gave it to me that year, and for about three years it worked exactly as expected. Then its 3G stopped working. I contacted Amazon, but they couldn't figure out why.
 
-## Losing 3G, then losing WiFi too
+## Losing 3G, then losing Amazon too
 
-One of the suggested fixes was to install a new firmware version. After I did that, the WiFi broke as well: the Kindle could still browse the internet, but it could no longer connect to my Amazon account. I called customer service about ten times, and none of those calls led anywhere. According to them, some unexplained bug had caused it.
+One of the suggested fixes was to install a new firmware version. After I did that, the Kindle could still browse the internet, but it could no longer connect to my Amazon account. I called customer service about ten times, and none of those calls led anywhere. According to them, some unexplained bug had caused it.
 
 Eventually, after a lot of back and forth, I managed to get a refund, even though the device was out of warranty. Amazon couldn't explain what had gone wrong, so they agreed to it.
 
-Without a connection, one of my favorite features, syncing across devices, stopped working. The Kindle still worked as a basic e-reader: I could drag books onto it manually over USB. But all the online features were gone, and there's not much you can do about that once you're inside Amazon's walled garden.
+Without that connection, one of my favourite features, syncing across devices, stopped working. The Kindle still worked as a basic e-reader: I could drag books onto it manually over USB. But all the online features were gone, and there's not much you can do about that once you're inside Amazon's walled garden.
 
 ## Considering another e-reader
 

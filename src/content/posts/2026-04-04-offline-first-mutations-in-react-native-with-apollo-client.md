@@ -2,6 +2,7 @@
 title: Offline-First Mutations in React Native with Apollo Client
 description: How to build a persistent offline mutation queue for React Native apps using Apollo Client, AsyncStorage, and a custom hook that survives app restarts.
 pubDatetime: 2026-04-04
+modDatetime: 2026-12-23
 tags:
   - dev
   - react-native
@@ -38,7 +39,7 @@ Apollo's built-in `RetryLink` handles transient failures well. We configured it 
 const retryLink = new RetryLink({
   delay: {
     initial: 500,
-    max: 500 * 4 ** 4, // ~128 seconds
+    max: 500 * 4 ** 4, // ~128 seconds, a cap that 5 attempts never reach
     jitter: true,
   },
   attempts: {
@@ -86,23 +87,21 @@ interface QueuedMutation {
 
 ### Deduplication
 
-One of the trickiest problems with offline queues is preventing duplicates. If a user taps "Save" twice while offline, you don't want two identical mutations sitting in the queue. We solve this with deterministic variable hashing, sorting object keys before `JSON.stringify` to ensure consistent comparison regardless of key order:
+One of the trickiest problems with offline queues is preventing duplicates. If a user taps "Save" twice while offline, you don't want two identical mutations sitting in the queue. We solve this with deterministic variable hashing, sorting object keys at every level to ensure consistent comparison regardless of key order:
 
 ```typescript
-const hashVariables = (variables: OperationVariables): string => {
-  const sortedKeys = Object.keys(variables).sort();
-  const sortedObj = sortedKeys.reduce(
-    (acc, key) => {
-      acc[key] = variables[key];
-      return acc;
-    },
-    {} as Record<string, unknown>
-  );
-  return JSON.stringify(sortedObj);
-};
+const sortKeys = (_key: string, value: unknown) =>
+  value !== null && typeof value === "object" && !Array.isArray(value)
+    ? Object.fromEntries(
+        Object.entries(value).sort(([a], [b]) => (a < b ? -1 : 1))
+      )
+    : value;
+
+const hashVariables = (variables: OperationVariables): string =>
+  JSON.stringify(variables, sortKeys);
 ```
 
-When enqueuing, we check for duplicates by comparing both the serialized mutation string and the variable hash:
+When enqueuing, we compare both the serialized mutation string and the variable hash with the last mutation in the queue:
 
 ```typescript
 async enqueueMutation(
@@ -112,15 +111,12 @@ async enqueueMutation(
   const mutationString = print(mutation);
   const queue = await this.getQueue();
 
-  const variablesHash = hashVariables(variables);
-  const duplicate = queue.find(
-    (qm) =>
-      qm.mutation === mutationString &&
-      hashVariables(qm.variables) === variablesHash,
-  );
-
-  if (duplicate) {
-    return duplicate.id; // Return existing ID, don't enqueue again
+  const last = queue.at(-1);
+  if (
+    last?.mutation === mutationString &&
+    hashVariables(last.variables) === hashVariables(variables)
+  ) {
+    return last.id; // Return existing ID, don't enqueue again
   }
 
   const id = uuidv4();
@@ -140,6 +136,8 @@ async enqueueMutation(
   return id;
 }
 ```
+
+Only the last mutation counts. If a user turns a setting on, off, and on again, the third mutation is identical to the first, but skipping it would leave the setting off.
 
 ### Queue Processing
 
@@ -190,7 +188,7 @@ The `isProcessing` flag is important: without it, multiple network reconnection 
 
 ## useOfflineMutation
 
-The hook is designed as a drop-in replacement for Apollo's `useMutation`. Same signature, same return type. The magic happens inside the mutate function:
+The hook is designed as a drop-in replacement for Apollo's `useMutation`. Same signature, same return type. This is the code for Apollo Client 3: version 4 removed `ApolloError`, so the error check is different there. The magic happens inside the mutate function:
 
 ```typescript
 export const useOfflineMutation = <
@@ -236,10 +234,12 @@ export const useOfflineMutation = <
               ? error.networkError.statusCode
               : undefined;
 
-          const isRetryable = !statusCode || statusCode >= 500;
+          const isRetryable =
+            error.graphQLErrors.length === 0 &&
+            (!statusCode || statusCode >= 500);
 
           if (isRetryable) {
-            // Server error: apply optimistic update and queue
+            // Network or server error: apply optimistic update and queue
             if (updateFn) {
               updateFn(
                 mutationQueue.getClient().cache,
@@ -248,10 +248,10 @@ export const useOfflineMutation = <
               );
             }
             await mutationQueue.enqueueMutation(mutation, variables);
-            return { data: undefined, errors: error.graphQLErrors };
+            return { data: undefined, errors: undefined };
           }
         }
-        // Non-retryable error (4xx, validation) — throw it
+        // Non-retryable error (4xx, GraphQL errors) — throw it
         throw error;
       }
     },
@@ -277,6 +277,7 @@ This is a key design decision. Not all errors deserve to be queued:
 - **No status code** (network error) → retryable
 - **5xx** (server error) → retryable
 - **4xx** (client error, validation, auth) → throw immediately
+- **GraphQL errors** → throw immediately. They usually arrive with HTTP 200, so they have no error status code and need their own check
 
 A 400 Bad Request won't magically fix itself on retry. A 503 Service Unavailable probably will.
 
@@ -357,6 +358,8 @@ This approach has some known limitations worth calling out:
 4. **No queue expiration**: A mutation queued weeks ago will still attempt to execute. Adding a TTL based on the stored timestamp would prevent truly stale mutations from running.
 5. **Sequential processing**: Mutations are processed one at a time. For most apps this is fine, but high-throughput scenarios might benefit from batching.
 6. **Every error is retried in the queue**: unlike the hook, the queue doesn't check for 4xx errors, so a request the server rejects is still tried 5 times before it's discarded.
+7. **Server errors wait**: the queue is processed only when the network changes or the app starts, so a mutation queued after a 5xx can wait there for a while.
+8. **Not safe if the app closes halfway**: the queue is saved only at the end of the loop, so if the app is killed while processing it, the mutations that already ran are sent again.
 
 ## Conclusion
 

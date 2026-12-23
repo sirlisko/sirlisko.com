@@ -15,7 +15,7 @@ Last Wednesday I went to visit an Amazon fulfillment center. It started with a p
 
 I thought, why not? I was curious to see how the whole thing actually works. At sign-up there were several sites to choose from. The closest one to London is in _Dartford_, called _LCY3_, named after the nearest airport[^1]. It's the biggest fulfillment center in Europe, covering an area the size of seven football pitches placed side by side.
 
-Sign-up also included a short survey, questions like "What do you think about Amazon" or "Amazon treats its employees well", to answer from Strongly Positive/Agree to Strongly Negative/Disagree. Obviously the whole process is a way for Amazon to clean up its image in front of visitors, so I answered honestly. I don't think much of Amazon as a company, not for its aggressive strategy, and not for how differently it treats people up and down its own ladder, from the driver delivering your parcel to the people at the top. That gap is huge. Still, I'll admit some of the initiatives I saw on the tour were genuinely good. I don't want to get into the discussion about AI training, because it's a difficult topic and, right now, probably one of the most negative ones out there. Finding a company that does it ethically is a real challenge.
+Sign-up also included a short survey, questions like "What do you think about Amazon" or "Amazon treats its employees well", to answer from Strongly Positive/Agree to Strongly Negative/Disagree. Obviously the whole process is a way for Amazon to clean up its image in front of visitors, so I answered honestly. I don't think much of Amazon as a company, not for its aggressive strategy, and not for how differently it treats people up and down its own ladder, from the driver delivering your parcel to the people at the top. That gap is huge. Still, I'll admit some of the initiatives I saw on the tour were genuinely good.
 
 The center took about an hour and a half to reach from London, by public transport. Our group was about twenty people, led by one tour guide and three assistants, who walked us through every step of the process, from the moment goods arrive to the moment they're shipped out. At each stop we were allowed to ask a maximum of three questions.
 
@@ -29,7 +29,7 @@ The part I found genuinely interesting is how the stock itself is stored. Instea
 
 According to the guide, items are placed on these shelves at random, with a few obvious exceptions. Food can't sit next to something that could contaminate it, brake fluid for a car, for example.
 
-The random part exists for a good reason. When the first Harry Potter book came out, everyone ordered it at the same time, and all the copies ended up stored in the same spot. That created a huge bottleneck when it was time to pick and pack them all. Now, a single title can be split across up to fifty different spots on fifty different mobile shelves, so fifty orders for it can be picked in parallel instead of everyone queuing for the same shelf.
+The random part exists for a good reason. When one of the Harry Potter books came out, everyone ordered it at the same time, and all the copies ended up stored in the same spot. That created a huge bottleneck when it was time to pick and pack them all. Now, a single title can be split across up to fifty different spots on fifty different mobile shelves, so fifty orders for it can be picked in parallel instead of everyone queuing for the same shelf.
 
 ## From totes to shelves
 

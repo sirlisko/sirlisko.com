@@ -2,7 +2,7 @@
 title: How to Install User Scripts
 description: How to install and run user scripts across different browsers, with a user script manager like Tampermonkey.
 pubDatetime: 2015-05-04
-modDatetime: 2026-11-18
+modDatetime: 2026-12-23
 tags:
   - dev
 replyPrompt: "Which user scripts do you run every day?"
@@ -20,10 +20,13 @@ Converting a script is simple: you add a _metadata block_ at the top of the file
 ```js
 // ==UserScript==
 // @name        My script
+// @version     1.0.0
 // @match       https://example.com/*
 // @updateURL   https://example.com/my-script.user.js
 // ==/UserScript==
 ```
+
+The script is updated only when the number in `@version` goes up.
 
 ## Install a user script manager
 

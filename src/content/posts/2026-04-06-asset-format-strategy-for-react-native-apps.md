@@ -87,11 +87,12 @@ If you're unsure, ask yourself: _"Is this a photograph?"_ If yes, WebP. _"Does t
 
 ## Implementation in Expo
 
-Our app uses four libraries, each matched to a format:
+Our app uses these libraries, each matched to a format:
 
 - [`expo-image`](https://docs.expo.dev/versions/latest/sdk/image/) for WebP (and any raster format)
 - [`react-native-svg`](https://github.com/software-mansion/react-native-svg) + [`react-native-svg-transformer`](https://github.com/kristerkari/react-native-svg-transformer) for SVG
 - [`lottie-react-native`](https://github.com/lottie-react-native/lottie-react-native) for Lottie animations
+- [`expo-video`](https://docs.expo.dev/versions/latest/sdk/video/) for compressed MP4
 - [`phosphor-react-native`](https://github.com/duongdev/phosphor-react-native) for iconography (SVG-based)
 
 ### SVG as Components
@@ -151,7 +152,7 @@ In our app, this breaks down to roughly 70 WebP images, 50 SVG vectors, and 12 L
 
 ## Converting Existing Assets
 
-When we formalised this strategy, the app already had a mix of formats. Converting was straightforward with two CLI tools.
+When we formalised this strategy, the app already had a mix of formats. Converting was straightforward with three CLI tools.
 
 ### PNG/JPEG to WebP
 

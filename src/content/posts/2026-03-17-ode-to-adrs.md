@@ -33,7 +33,7 @@ The original format doesn't include them, but I personally like to add a few ext
 
 When I start a new project, I love beginning with the documentation. Before writing the first line of code, I want to think through the decisions and write them down. It forces clarity. It forces you to articulate _why_ you're choosing TypeScript over JavaScript, why GraphQL over REST, why this architecture over that one.
 
-I did exactly this for a [code challenge](https://github.com/sirlisko/martian-robots-simulator/tree/main/docs/adr) I built some time ago. Even for a relatively small project, I documented decisions about the tech stack, testing framework, code structure, and CI setup. Some might say it was overkill for a code challenge, but who hired me told me they loved it. Every choice was traceable, every trade-off was explicit.
+I did exactly this for a [code challenge](https://github.com/sirlisko/martian-robots-simulator/tree/main/docs/adr) I built some time ago. Even for a relatively small project, I documented decisions about the tech stack, testing framework, code structure, and CI setup. Some might say it was overkill for a code challenge, but the people who hired me told me they loved it. Every choice was traceable, every trade-off was explicit.
 
 The key insight is that ADRs capture the **"why"**, not just the "what". Code tells you what the system does. Comments (sometimes) tell you how. But ADRs tell you _why_ it does it that way. That "why" is the first thing that gets lost as time passes and people move on.
 
@@ -57,11 +57,11 @@ Now, with AI tools becoming part of our daily workflow, writing and maintaining 
 
 This doesn't mean the thinking is automated. You still need to understand the trade-offs, debate the options with your team, and make the call. But the mechanical overhead of writing it all down? That's been drastically reduced. There's really no excuse anymore.
 
-## What's Next
+## What Came Next
 
-I've been writing ADRs almost weekly in my current project, and some of them have turned into quite thorough documents, covering everything from image format strategies in React Native to offline mutation queues and cache persistence. I'm planning to start porting some of the best ones into blog posts, as I think they could be genuinely useful to others facing similar decisions.
+I've been writing ADRs almost weekly in my current project, and some of them have turned into quite thorough documents, covering everything from image format strategies in React Native to offline mutation queues and cache persistence. I turned some of the best ones into blog posts, as I think they could be useful to others facing similar decisions.
 
-In particular, I'm working on a series of 2-3 posts about **my experiences with React Native / Expo**, covering topics like image format selection (WebP vs SVG vs Lottie), compression strategies, and how to keep your app bundle lean. Stay tuned for that.
+You can find them in the series [A Year Building a React Native App with Expo](/blog/a-year-building-a-react-native-app-with-expo).
 
 ## Keep the Documentation in the Code
 

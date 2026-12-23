@@ -45,9 +45,9 @@ With a wrench in hand, I got the axle out, and out fell a handful of tiny ball b
 
 Minor panic. I was already covered in grease, since the bike was filthy in there, clearly nobody had touched that part in years, decades even. I tried to keep going but couldn't get the cassette off, and by then it was late, so I stopped for the night.
 
-## YouTube for the rescue
+## YouTube to the rescue
 
-The next day I went to buy grease, watching an unreasonable number of YouTube videos in the meantime on how to actually do this. Back home, I picked up the spoke wrench, put in what I can only describe as superhuman effort, half-bent the tool in the process, and still couldn't shift it. I ended up coaxing the ball bearings back into place with sticks and screwdrivers, swearing in a way I'm not proud of, swinging between "I am basically a mechanic now" and total despair, sometimes within the same minute.
+The next day I went to buy grease, watching an unreasonable number of YouTube videos in the meantime on how to actually do this. Back home, I picked up the spoke wrench, put in what I can only describe as superhuman effort, half-bent the tool in the process, and still couldn't get the cassette off. I ended up coaxing the ball bearings back into place with sticks and screwdrivers, swearing in a way I'm not proud of, swinging between "I am basically a mechanic now" and total despair, sometimes within the same minute.
 
 Every step I second-guessed myself. Did I just put that back the wrong way round? I'd stop, wash my hands, start another YouTube video, try to match it to my specific hub, and go again. This happened more times than I'd like to admit, including once when I overtightened the axle nut and the wheel stopped spinning entirely.[^1]
 

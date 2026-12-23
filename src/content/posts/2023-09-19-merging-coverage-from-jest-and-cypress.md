@@ -2,6 +2,7 @@
 title: Merging Coverage from Jest and Cypress
 description: How to unify unit and E2E test coverage into a single report. Solving inconsistency issues between SWC (Next.js/Jest) and Babel (Cypress).
 pubDatetime: 2023-09-19
+modDatetime: 2026-12-23
 tags:
   - dev
   - github
@@ -156,7 +157,7 @@ The following scripts ensure proper execution:
 "coverage:teardown": "rm babel.config.js"
 ```
 
-The **pre/post hooks** guarantee that no `babel.config.js` is present outside of coverage testing.
+The **pre/post hooks** keep `babel.config.js` out of everything except coverage testing. npm skips the `post` hook when the script fails, though, so after a failed run you need to run `npm run coverage:teardown` by hand.
 
 ## Merging coverage from Jest and Cypress
 
@@ -182,7 +183,7 @@ To get a complete test coverage report, we need to combine results from **Jest**
 4. **Merging Reports**
    - We download the coverage artifacts and merge them using `nyc`.
    - We generate reports based on the merged coverages.
-   - We sanitise the file paths contained in the coverage using `sed` (otherwise they are absolute paths on the runner, like `/home/runner/actions-runner/_work/...`).
+   - We sanitise the file paths contained in the coverage using `sed` (otherwise they are absolute paths on the runner, like `/home/runner/work/...`).
 
 ```mermaid
 flowchart TB
@@ -315,7 +316,7 @@ coverage:
         npx nyc merge coverage
         mv coverage.json .nyc_output/out.json
         npx nyc report --reporter text --reporter json-summary --report-dir coverage --exclude-after-remap false
-        sed -i -e 's/\/home\/runner\/actions-runner\/_work\/my-repo\/my-repo\///g' coverage/coverage-summary.json
+        sed -i -e "s#$GITHUB_WORKSPACE/##g" coverage/coverage-summary.json
 
     - name: Coverage Diff
       uses: greatwizard/coverage-diff-action@v1
@@ -327,7 +328,7 @@ coverage:
 #### Key points
 
 - **Artifact download and merge:** Get all the coverage artifacts and create one coverage output.
-- **Absolute path sanitisation:** Uses `sed` to clean file paths in reports. Replace `my-repo/my-repo` with your repository's path on the runner.
+- **Absolute path sanitisation:** Uses `sed` to clean file paths in reports. `$GITHUB_WORKSPACE` is the path of your repository on the runner.
 - **Coverage diff:** Comments on the PR with the change in combined coverage.
 
 ## Gotchas

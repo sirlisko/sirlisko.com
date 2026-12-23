@@ -12,7 +12,7 @@ Final Fantasy is, without a doubt, my favourite game series of all time. Final F
 
 Final Fantasy XVI stayed under my radar for a while, even though one of my best gaming buddies recommended it to me more than once. I wasn't very excited about it, mostly because the last few games in the series hadn't been as good as the PlayStation and PlayStation 2 ones. Then it came to PS Plus, which gave me the push I needed. It was on my list, just not near the top, but free access made it an easy choice.
 
-I started it right after finishing Persona 5, which had drained a lot of my energy with its length and how much it talks.[^1] My first impression was how cinematic the whole thing felt. The game clearly wants its fights to look as stunning as possible.
+I started it right after finishing Persona 5, which had drained a lot of my energy with its length and how much it talks. My first impression was how cinematic the whole thing felt. The game clearly wants its fights to look as stunning as possible.
 
 ## World and story
 
@@ -44,7 +44,7 @@ The game openly borrows from things it likes. There's a direct reference to Devi
 
 On the mechanics side, it reminded me of the latest God of War games: walk around, fight, walk around, fight, just with more filler in between. Managing abilities and upgrading weapons works in a similar way, though God of War does it better.
 
-By the later parts of the game, especially on _Final Fantasy_ difficulty (the hardest setting), the loop got very repetitive. You'd run into a group of enemies, walk a bit further, run into the same group again, and beat them the same way every time. That said, some individual fights were great, especially the Behemoth fight, though the best Behemoth fight I've ever had in a game was still the one in the Monster Hunter World crossover.[^2]
+By the later parts of the game, especially on _Final Fantasy_ difficulty (the hardest setting), the loop got very repetitive. You'd run into a group of enemies, walk a bit further, run into the same group again, and beat them the same way every time. That said, some individual fights were great, especially the Behemoth fight, though the best Behemoth fight I've ever had in a game was still the one in the Monster Hunter World crossover.[^1]
 
 ## Final thoughts
 
@@ -52,6 +52,4 @@ I'm glad I finished it. Overall, it's enjoyable, but I don't see myself playing 
 
 Final Fantasy is dead. Long live Final Fantasy.
 
-[^1]: Persona 5 is very long and has a lot of dialogue, and by the time I finished it I had little energy left for another big RPG.
-
-[^2]: Final Fantasy XV had a crossover with Monster Hunter World that added a Behemoth fight to that game. For me, it's still the best version of that fight in either game.
+[^1]: Final Fantasy XIV had a crossover with Monster Hunter World that added a Behemoth fight to that game. For me, it's still the best version of that fight in either game.

@@ -12,7 +12,7 @@ Today I visited the kitchen of _Charlie Bigham's_, a company that makes high-end
 
 ![Outside Charlie Bigham's kitchen in north-west London](./images/charlie-bighams-kitchen-tour/outside.jpeg)
 
-They have donated food to the charity before. I remember a big bag of cheese sauce, about 5 kg. Forgive me if I sound too Italian, but when I see a 5 kg bag of cheese sauce, I raise at least one eyebrow. Instead, it was very good, even though they had thrown it away. We used it more than once, we even froze it, and it stayed good.
+They have donated food to the charity before. I remember a big bag of cheese sauce, about 5 kg. Forgive me if I sound too Italian, but when I see a 5 kg bag of cheese sauce, I raise at least one eyebrow. But it was very good, even though they had thrown it away. We used it more than once, we even froze it, and it stayed good.
 
 ## The visit
 
@@ -48,7 +48,7 @@ They also talked about sustainability. They care about it, and being profitable 
 
 It really is an assembly line, and I didn't expect that. I expected either something more homemade and simple, or something more automated. Not rows of people standing there, each doing one single task all day. But maybe I don't know the brand well enough. I don't want to sound snobbish, but I don't buy ready meals like these, so I'm not their target audience.
 
-On the way back I was talking about it with other volunteers. When I visited [Amazon's fulfillment center](/blog/amazon-fulfillment-center-tour), I had almost no expectations. I went in expecting the worst, and it was a bit better than that. Here I expected something better, and I came back with lower expectations. I expected something more ethical, not in how the food is made, I can't judge that, but in how the workers are managed.
+On the way back I was talking about it with other volunteers. When I visited [Amazon's fulfillment center](/blog/amazon-fulfillment-center-tour), I had very low expectations, and it was a bit better than that. Here I expected something better, and I came back a bit disappointed. I expected something more ethical, not in how the food is made, I can't judge that, but in how the workers are managed.
 
 This is just my point of view, from someone who saw the factory over a couple of hours, so it may be biased. Still, it was an interesting experience and I'm glad I went. It's the second company I've visited lately. I almost want to make it a series.
 

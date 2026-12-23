@@ -2,6 +2,7 @@
 title: "Upgrading Through Three Major Expo Versions (and Getting to Zero Warnings)"
 description: What it takes to upgrade a production React Native app through Expo 53, 54, and 55, the breaking changes, the dependency hell, and the payoff.
 pubDatetime: 2026-04-02
+modDatetime: 2026-12-23
 tags:
   - dev
   - react-native
@@ -57,7 +58,7 @@ The first major upgrade. The main challenges:
 - **Deprecated APIs**: Several React Native APIs were deprecated or moved. `EventEmitter` listeners changed signature, `DeviceEventEmitter` usage needed updating.
 - **Testing library updates**: `@testing-library/react-native` had breaking changes in its query APIs and event simulation.
 
-The process was always the same: run `npx expo install --fix`, see what breaks, fix it, run tests, repeat. The `npx expo install --fix` command updates packages to versions compatible with the current Expo SDK, which handles most of the mechanical work. The remaining work is everything it can't detect: runtime behaviour changes, test failures from API shifts, and native module incompatibilities that only surface when you actually build.
+The process was always the same: install the new `expo` version, run `npx expo install --fix`, see what breaks, fix it, run tests, repeat. The `npx expo install --fix` command updates packages to versions compatible with the current Expo SDK, which handles most of the mechanical work. The remaining work is everything it can't detect: runtime behaviour changes, test failures from API shifts, and native module incompatibilities that only surface when you actually build.
 
 ## Expo 54
 
@@ -69,7 +70,7 @@ This is the hidden cost of patches: they solve a problem today, but they need to
 
 ## Expo 55
 
-The biggest jump. Three files changed, but the lock file diff was massive, around 5 thousand lines of changes, but mostly dependency tree simplifications.
+The biggest jump. Three files changed, but the lock file diff was massive, around 5 thousand lines, mostly dependency tree simplifications.
 
 This was also the version that completed the transition to the **new architecture** (Fabric renderer and TurboModules). The new architecture had been the default since Expo 53, but Expo 55 removed the old one entirely. For our app, this meant:
 
@@ -77,13 +78,13 @@ This was also the version that completed the transition to the **new architectur
 - Testing gesture handling, animations, and native transitions for regressions
 - Updating any code that relied on the old bridge APIs
 
-The payoff was real: faster startup, more efficient re-renders, and better interop between JavaScript and native code. But the migration required testing every screen, because the new architecture changes how the bridge works under the hood. Subtle rendering differences can appear in places you don't expect.
+The payoff was real: faster startup, more efficient re-renders, and better interop between JavaScript and native code. But the migration required testing every screen, because the new architecture replaces the bridge under the hood. Subtle rendering differences can appear in places you don't expect.
 
 ## The Upgrade Playbook
 
 After doing this three times, I settled into a pattern:
 
-**1. Start with `npx expo install --fix`.** Let it update compatible packages automatically. This handles 80% of the mechanical work.
+**1. Start with `pnpm add expo@^55.0.0`, then `npx expo install --fix`.** The first moves you to the new SDK, the second updates the other packages to match. This handles 80% of the mechanical work.
 
 **2. Run the build immediately.** Don't fix TypeScript errors first; build for iOS and Android and see what _actually_ breaks at the native level. TypeScript errors are easy to fix; native build failures are where the real work is.
 

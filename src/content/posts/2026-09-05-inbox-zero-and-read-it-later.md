@@ -29,7 +29,7 @@ With more than 50 emails to go through, this was my process:
 - **First, anything that needed my input.** I replied to all the work emails and anything that needed an action from me, like filling in forms.
 - **Then the newsletters and mailing lists.** For each one, I did a quick read of the topics. If something long and interesting caught my eye, I saved it to Readeck. If it was just a link that seemed useful for later, I put it in a triage folder in Raindrop.io instead.
 
-That last part does shift the problem a bit further upstream, but having a handful of links to triage in Raindrop is a very different experience from having five emails each containing thirty links, most of which, honestly, I don't care about. The former is manageable. The second is just a mess.
+That last part does shift the problem a bit further upstream, but having a handful of links to triage in Raindrop is a very different experience from having five emails each containing thirty links, most of which, honestly, I don't care about. The former is manageable. The latter is just a mess.
 
 My plan was to clear five emails a day for two weeks. But once I got started, I found the motivation to get through the whole backlog in a couple of days. Out of the 50-plus emails, I ended up with about 40 new items in Readeck and fewer than 10 links to sort in Raindrop. I'm happy with that, because one of my goals was to save up more long reads for my free time, instead of wasting time on Reddit or news sites. Now I can read something longer in the morning before my routine starts, or in
 the evening while winding down.

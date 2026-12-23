@@ -2,6 +2,7 @@
 title: Bulk Image Conversion to WebP with a Simple Zsh Function
 description: A practical Zsh function to batch convert images to WebP format with ImageMagick, often cutting file sizes by 25-50%.
 pubDatetime: 2025-08-08
+modDatetime: 2026-12-23
 tags:
   - dev
 ---
@@ -24,7 +25,7 @@ brew install imagemagick
 sudo apt-get install imagemagick
 ```
 
-Ubuntu and Debian still ship ImageMagick 6, which has no `magick` command: use `convert` instead in the function below.
+Older versions, like Debian 12, ship ImageMagick 6, which has no `magick` command: use `convert` instead in the function below.
 
 ## The Simple Solution
 
@@ -32,7 +33,7 @@ Here's the function I use daily, simple, effective, and gets the job done:
 
 ```bash
 convert_to_webp() {
-  setopt local_options null_glob  # prevent 'no matches found' errors
+  setopt local_options null_glob no_case_glob  # no 'no matches found' errors, and match .JPG too
   for ext in jpg jpeg png; do
     for f in *.$ext; do
       [ -e "$f" ] || continue
@@ -44,7 +45,7 @@ convert_to_webp() {
 }
 ```
 
-That's it. No complicated options, no verbose output, just converts every JPG, JPEG, and PNG in the current directory to WebP with sensible defaults.
+That's it. No complicated options, no verbose output, just converts every JPG, JPEG, and PNG in the current directory to WebP with sensible defaults. If two images have the same name, like `photo.jpg` and `photo.png`, the second one overwrites the first.
 
 ### Why These Defaults?
 

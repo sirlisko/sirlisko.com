@@ -2,7 +2,7 @@
 title: Storybook in Expo Router Without Replacing Your App
 description: How to integrate on-device Storybook as an Expo Router route with three layers of production exclusion and zero bundle size impact.
 pubDatetime: 2026-04-05
-modDatetime: 2026-10-28
+modDatetime: 2026-12-23
 tags:
   - dev
   - react-native
@@ -20,7 +20,7 @@ _This post is part of [A Year Building a React Native App with Expo](/blog/a-yea
 
 Most React Native Storybook setups follow the same pattern: replace the app's entry point with the Storybook UI. You either swap a root component, toggle a flag that conditionally renders Storybook instead of your app, or maintain a separate build configuration entirely. It works, but it's clunky: you lose your app while browsing stories, you need a rebuild to switch between modes, and it's not something you can easily share with non-developers.
 
-We wanted something different. Our app uses [Expo Router](https://docs.expo.dev/router/introduction/) for file-based routing, and we wanted Storybook to be _just another route_. Navigate to `/storybook`, browse components, press back, you're in the app again. No rebuild, no separate entry point, no special build profiles.
+We wanted something different. Our app uses [Expo Router](https://docs.expo.dev/router/introduction/) for file-based routing, and we wanted Storybook to be _just another route_. Navigate to `/storybook`, browse components, press back, you're in the app again. No rebuild, no separate entry point.
 
 The challenge was making this work without leaking Storybook into production builds. We ended up with a three-layer exclusion strategy that guarantees zero bundle size impact in production while making Storybook trivially accessible in development and preview builds.
 
@@ -71,7 +71,7 @@ The route is registered in the app's layout, but guarded behind an environment v
 </Stack.Protected>
 ```
 
-When `EXPO_PUBLIC_STORYBOOK_ENABLED` is not `"true"`, the route simply doesn't exist. Navigating to `/storybook` would 404 like any other unregistered route.
+When `EXPO_PUBLIC_STORYBOOK_ENABLED` is not `"true"`, the route simply isn't available, and Expo Router never opens `/storybook`.
 
 ## Three Layers of Production Exclusion
 
@@ -81,7 +81,7 @@ This is where things get interesting. A single env var check might feel fragile 
 
 ### Layer 1: Route Guard
 
-The `Stack.Protected` wrapper shown above ensures the route is only registered when the env var is set. Even if Storybook code somehow made it into the bundle, there would be no route pointing to it.
+The `Stack.Protected` wrapper shown above ensures the route can only be opened when the env var is set. Even if Storybook code somehow made it into the bundle, there would be no way to reach it.
 
 ### Layer 2: Environment Variable
 
@@ -152,6 +152,8 @@ const main: StorybookConfig = {
     "@storybook/addon-ondevice-backgrounds",
   ],
 };
+
+export default main;
 ```
 
 From experience, stories that live in a separate `stories/` directory far from the components they document tend to become outdated. Colocation keeps the story file visible whenever you modify a component; it's right there in the same folder, making it natural to update both together.
@@ -241,6 +243,8 @@ const preview: Preview = {
     },
   },
 };
+
+export default preview;
 ```
 
 This pulls the actual theme colours from the app's theme module, so the backgrounds match what users see in production, not arbitrary hex values that might drift over time.
@@ -252,7 +256,7 @@ To make Storybook quick to access during development, we added an item to the Ex
 ```typescript file=src/tools/devMenuItems.ts
 {
   name: "Storybook",
-  callback: () => router.replace("/storybook"),
+  callback: () => router.push("/storybook"),
 },
 ```
 
@@ -268,7 +272,7 @@ This is particularly useful for design teams. Instead of describing a component 
 
 Integrating Storybook as an Expo Router route instead of replacing the app entry point gives you the best of both worlds: a component catalogue that lives alongside your app, accessible with a single navigation, and completely invisible in production.
 
-The three-layer exclusion strategy (route guard, environment variable, and Metro bundler stripping) might feel like overkill, but each layer catches a different class of mistake. The route guard prevents navigation. The env var prevents accidental inclusion in build profiles. The Metro stripping prevents any Storybook code from entering the bundle. Together, they make it effectively impossible for Storybook to leak into production.
+The three-layer exclusion strategy (route guard, environment variable, and Metro bundler stripping) might feel like overkill, but each layer catches a different class of mistake. The route guard prevents navigation. The env var prevents accidental inclusion in build profiles. The Metro stripping prevents any Storybook code from entering the bundle. All three read the same variable, though, so its value in production is the one thing to get right. That's why the base profile sets it to `"false"` explicitly.
 
 The setup is minimal (a one-line route file, a Metro config wrapper, and an env var) but the payoff is significant: faster UI development, discoverable components, and a component catalogue that stakeholders can actually use.
 
