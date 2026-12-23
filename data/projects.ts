@@ -67,7 +67,7 @@ export const projects = [
 		title: "Moon",
 		description: [
 			"A live 3D Moon showing its real phase and position from where you stand, plus a lunar calendar.",
-			"Textured with NASA imagery, with the phase and position calculated rather than fetched.",
+			"Built from NASA imagery and elevation data, with the phase and position calculated rather than fetched.",
 		],
 		screenshot: "moon",
 		links: {
