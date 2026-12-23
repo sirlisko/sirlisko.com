@@ -2,6 +2,7 @@
 import "@fontsource/ibm-plex-mono/latin-400.css";
 import "@fontsource/ibm-plex-mono/latin-600.css";
 import { friends } from "../../data/friends";
+import me from "../../data/me";
 import FaceLink from "../components/FaceLink.astro";
 import Links from "../components/Links.astro";
 import { ogCard } from "../config";
@@ -48,6 +49,18 @@ const host = (url: string) => new URL(url).host;
 					</a>
 				</li>
 			))}
+			<li class="you">
+				<a
+					href={`mailto:${me.email}`}
+					data-track="contact"
+					data-track-via="friends"
+				>
+					<span class="rank">{rank(friends.length)}</span>
+					<span class="initials">You</span>
+					<span class="score">000000</span>
+					<span class="note">{me.email} · Enter your initials</span>
+				</a>
+			</li>
 		</ol>
 
 		<footer class="coin">
@@ -166,6 +179,17 @@ li:nth-child(3n + 3) .rank {
 
 .initials {
 	color: var(--white);
+}
+
+/* The empty slot at the bottom of the table. */
+.you {
+	.initials {
+		text-transform: uppercase;
+	}
+
+	:is(.rank, .score) {
+		color: #8c8c8c;
+	}
 }
 
 .score {
