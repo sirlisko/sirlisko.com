@@ -65,6 +65,27 @@ const number = new Intl.NumberFormat("en-GB");
 	height: clamp(280px, 40svh, 360px);
 	overflow: hidden;
 	background: linear-gradient(to bottom, var(--sky-top), var(--sky) 55%);
+
+	/* The same coast after dark, under the stars. */
+	@media (prefers-color-scheme: dark) {
+		--sky-top: #04041c;
+		--sky: #482068;
+		--sea: #0c1040;
+		--sand: #584c70;
+		--sand-dark: #483e60;
+		--kerb: #b01020;
+		--road: #34343c;
+		--road-dark: #2a2a32;
+		--line: #b8b8c8;
+		--palm: #143c30;
+		--palm-light: #205844;
+		--trunk: #4c3440;
+		--trunk-dark: #382430;
+		background:
+			radial-gradient(#fff 1px, transparent 1.5px) 20px 12px / 170px 90px,
+			radial-gradient(#b8b8f0 1px, transparent 1.5px) 95px 60px / 130px 110px,
+			linear-gradient(to bottom, var(--sky-top), var(--sky) 55%);
+	}
 }
 
 .hud {
