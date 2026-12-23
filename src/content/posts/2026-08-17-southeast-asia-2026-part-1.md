@@ -107,7 +107,7 @@ Just outside the city we visited Batu Caves: a long, brightly coloured staircase
 
 ![Batu Caves, Kuala Lumpur](./images/south-east-asia-2026-part-1/kuala-lumpur-baku-cave.jpeg)
 
-We also stopped at the city's central forest park, directly under the KL Tower, full of monkeys, including a few with babies still carrying their striking golden-orange baby fur. That was a genuine highlight, though a sudden downpour cut the visit shorter than I'd have liked. One or two days is enough for Kuala Lumpur. I wouldn't build a trip specifically around it, but with Ana not at her best we skipped a side trip to Malacca I'd half considered, and I have no regrets about the time we did spend there.
+We also stopped at the city's central forest park, directly under the KL Tower, full of monkeys, including a few with babies still carrying their striking golden-orange baby fur. That was a genuine highlight, though a sudden downpour cut the visit shorter than I'd have liked. Two or three days are enough for Kuala Lumpur. I wouldn't build a trip specifically around it, but with Ana not at her best we skipped a side trip to Malacca I'd half considered, and I have no regrets about the time we did spend there.
 
 ![Baby silvered langurs at KL's forest park](./images/south-east-asia-2026-part-1/kuala-lumpur-golden-monkey.jpeg)
 
