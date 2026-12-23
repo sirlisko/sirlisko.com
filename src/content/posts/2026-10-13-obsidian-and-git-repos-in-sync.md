@@ -2,6 +2,7 @@
 title: Keeping Obsidian and My Git Repos in Sync
 description: How I made folders from my code repos show up in my Obsidian vault, on the Mac and on the iPhone, and the options I tried and rejected on the way.
 pubDatetime: 2026-10-13
+modDatetime: 2026-12-23
 tags:
   - dev
   - projects
@@ -90,7 +91,7 @@ What these do:
 - `perms = 0`: ignore file permissions, iCloud does not keep them the same
 - `prefer = newer` with `copyonconflict`: the conflict rule above
 - `silent`: print only errors, so the error log stays empty when everything works. The full history still goes to `logfile`
-- `confirmbigdel`: if one side suddenly loses most of its files, for example because I moved a folder, Unison stops instead of deleting everything on the other side
+- `confirmbigdel`: if one side suddenly loses all of its files, for example because I moved the folder, Unison stops instead of deleting everything on the other side. If only some files disappear, even most of them, it deletes them on the other side too
 
 Then one profile per repo:
 
@@ -119,6 +120,8 @@ root = /Users/me/Library/Mobile Documents/iCloud~md~obsidian/Documents/Vault/Blo
 </dict>
 </plist>
 ```
+
+This job syncs only the `blog` profile. For more repos, add one job per profile, or use [the script below](#a-script-for-all-of-this), which syncs all of them in one job.
 
 Before starting it, in Finder, right-click your vault folders and pick **Keep Downloaded**. Otherwise iCloud can remove the local copy of files to save space, and Unison would see them as missing and delete them from the repo too. Then start the job:
 
