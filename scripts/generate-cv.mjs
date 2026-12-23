@@ -86,24 +86,6 @@ const setMetadata = async (filePath, meta) => {
 
 const generatePdf = async (browser, baseUrl, path, outPath) => {
 	const page = await browser.newPage();
-	await page.setRequestInterception(true);
-	page.on("request", async (request) => {
-		const url = request.url();
-		if (url.startsWith(baseUrl) && url.endsWith(".webp")) {
-			try {
-				const res = await fetch(url.replace(".webp", ".png"));
-				if (res.ok) {
-					request.respond({
-						status: 200,
-						contentType: "image/png",
-						body: Buffer.from(await res.arrayBuffer()),
-					});
-					return;
-				}
-			} catch {}
-		}
-		request.continue();
-	});
 	const response = await page.goto(`${baseUrl}${path}`, {
 		waitUntil: "networkidle0",
 	});
