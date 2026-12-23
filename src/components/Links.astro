@@ -31,7 +31,9 @@ const PAUSE_TITLES: Record<typeof game, string> = {
 	<ul class="menu">
 		{links.map((link) => (
 			<li>
-				<a href={link.url} aria-current={current(link.name)}>{link.label}</a>
+				<a href={link.url} aria-current={current(link.name)}>
+					{link.label}
+				</a>
 			</li>
 		))}
 	</ul>
@@ -51,12 +53,14 @@ const PAUSE_TITLES: Record<typeof game, string> = {
 		<ul class="menu">
 			{links.map((link) => (
 				<li>
-				<a
-					href={link.url}
-					aria-current={current(link.name)}
-					autofocus={link.name === section}>{link.label}</a
-				>
-			</li>
+					<a
+						href={link.url}
+						aria-current={current(link.name)}
+						autofocus={link.name === section}
+					>
+						{link.label}
+					</a>
+				</li>
 			))}
 		</ul>
 		<slot name="pause" />
@@ -236,7 +240,7 @@ const PAUSE_TITLES: Record<typeof game, string> = {
 
 /* One cursor at a time: the parked one steps aside while another link is picked. */
 .menu:is(:hover, :has(:focus-visible))
-a[aria-current]:not(:hover, :focus-visible)::before {
+	a[aria-current]:not(:hover, :focus-visible)::before {
 	visibility: hidden;
 }
 

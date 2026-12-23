@@ -111,7 +111,9 @@ const update = () => {
 };
 
 document.addEventListener("scroll", () => {
-	frame ||= requestAnimationFrame(update);
+	if (!frame) {
+		frame = requestAnimationFrame(update);
+	}
 });
 
 document.addEventListener("astro:page-load", () => {

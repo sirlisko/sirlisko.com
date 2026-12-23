@@ -30,29 +30,31 @@ const years = [
 			<span class="sr-only">({yearPosts.length} posts)</span>
 		</Year>
 		<div>
-			{[...Map.groupBy(yearPosts, (post) => post.data.pubDatetime.getMonth())].map(
-				([month, monthPosts]) => (
-					<>
-						<Month class="month">{monthName.format(new Date(2000, month, 1))}</Month>
-						<ul>
-							{monthPosts.map((post) => (
-								<li class="h-entry">
-									<a href={postUrl(post)} class="row u-url" data-menu-item>
-										<time
-											class="day dt-published"
-											datetime={post.data.pubDatetime.toISOString()}
-										>
-											{String(post.data.pubDatetime.getDate()).padStart(2, "0")}
-										</time>
-										<KindIcon kind={postKind(post)} class="kind" />
-										<span class="p-name">{post.data.title}</span>
-									</a>
-								</li>
-							))}
-						</ul>
-					</>
-				),
-			)}
+			{[
+				...Map.groupBy(yearPosts, (post) => post.data.pubDatetime.getMonth()),
+			].map(([month, monthPosts]) => (
+				<>
+					<Month class="month">
+						{monthName.format(new Date(2000, month, 1))}
+					</Month>
+					<ul>
+						{monthPosts.map((post) => (
+							<li class="h-entry">
+								<a href={postUrl(post)} class="row u-url" data-menu-item>
+									<time
+										class="day dt-published"
+										datetime={post.data.pubDatetime.toISOString()}
+									>
+										{String(post.data.pubDatetime.getDate()).padStart(2, "0")}
+									</time>
+									<KindIcon kind={postKind(post)} class="kind" />
+									<span class="p-name">{post.data.title}</span>
+								</a>
+							</li>
+						))}
+					</ul>
+				</>
+			))}
 		</div>
 	</section>
 ))}

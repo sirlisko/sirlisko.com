@@ -41,7 +41,9 @@ const contacts: [name: string, url: string][] = [
 		{contacts.map(([name, url]) => (
 			<a href={url} data-track="contact" data-track-via={name.toLowerCase()}>
 				<span class="screen">{name}</span>
-				<span class="print">{url.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "")}</span>
+				<span class="print">
+					{url.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "")}
+				</span>
 			</a>
 		))}
 	</p>

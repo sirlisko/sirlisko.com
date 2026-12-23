@@ -32,7 +32,10 @@ const { stats } = Astro.props;
 		{stats.map(([value, label, print]) => (
 			<div>
 				<dt class="label">{label}</dt>
-				<dd>{value}{print && <span class="print"> ({print})</span>}</dd>
+				<dd>
+					{value}
+					{print && <span class="print"> ({print})</span>}
+				</dd>
 			</div>
 		))}
 	</Frame>

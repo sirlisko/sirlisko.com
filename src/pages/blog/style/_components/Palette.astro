@@ -22,12 +22,17 @@ const themes = [
 
 <div class="palette">
 	{themes.map(({ name, tokens }) => (
-		<section style={Object.fromEntries(tokens.map((t) => [`--${t.name}`, t.value]))}>
+		<section
+			style={Object.fromEntries(tokens.map((t) => [`--${t.name}`, t.value]))}
+		>
 			<h3 class="font-pixel">{name}</h3>
 			<ul>
 				{tokens.map((token) => (
 					<li>
-						<span class="swatch" style={{ background: `var(--${token.name})` }}></span>
+						<span
+							class="swatch"
+							style={{ background: `var(--${token.name})` }}
+						></span>
 						<code>--{token.name}</code>
 						<span class="value">{token.value}</span>
 					</li>

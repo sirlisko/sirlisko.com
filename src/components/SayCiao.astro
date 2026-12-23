@@ -27,7 +27,9 @@ const diagonal = Array.from({ length: 7 }, (_, i) => i + 1);
 		<rect width="16" height="12" fill="#fff" />
 		<path d="M0 0h16v1H0zM0 11h16v1H0zM0 0h1v12H0zM15 0h1v12h-1z" fill="#000" />
 		{diagonal.map((i) => <rect x={i} y={i} width="1" height="1" fill="#000" />)}
-		{diagonal.map((i) => <rect x={15 - i} y={i} width="1" height="1" fill="#000" />)}
+		{diagonal.map((i) => (
+			<rect x={15 - i} y={i} width="1" height="1" fill="#000" />
+		))}
 	</svg>
 </a>
 

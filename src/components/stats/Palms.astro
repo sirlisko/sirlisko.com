@@ -38,7 +38,9 @@ const PALMS = [
 			shape-rendering="crispEdges"
 			style={`--rest: ${rest}; --delay: ${(-i * TRIP) / PALMS.length}s; --trip: ${TRIP}s`}
 		>
-			{palm.map(([ink, d]) => <path class={ink} d={d} />)}
+			{palm.map(([ink, d]) => (
+				<path class={ink} d={d} />
+			))}
 		</svg>
 	))}
 </div>

@@ -15,12 +15,9 @@ const stars = (rating: number) =>
 	{label}: <a href={film.url}>{film.title}</a>
 	{film.year && ` (${film.year})`}
 	{film.rating !== undefined && (
-		<span
-			class="stars"
-			role="img"
-			aria-label={`rated ${film.rating} out of 5`}
-			>{stars(film.rating)}</span
-		>
+		<span class="stars" role="img" aria-label={`rated ${film.rating} out of 5`}>
+			{stars(film.rating)}
+		</span>
 	)}
 </p>
 

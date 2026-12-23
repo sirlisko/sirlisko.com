@@ -1,14 +1,14 @@
 const copyButtonLabel = "Copy";
 
 async function copyCode(block: HTMLPreElement, button: HTMLButtonElement) {
-	const text = block.querySelector("code")?.innerText;
+	const text = block.querySelector("code")?.textContent;
 
 	await navigator.clipboard.writeText(text ?? "");
 
-	button.innerText = "Copied";
+	button.textContent = "Copied";
 
 	setTimeout(() => {
-		button.innerText = copyButtonLabel;
+		button.textContent = copyButtonLabel;
 	}, 700);
 }
 

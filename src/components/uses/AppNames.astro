@@ -11,7 +11,13 @@ const { apps } = Astro.props;
 {apps.map((app, i) => (
 	<>
 		{i > 0 && <span class="sep">, </span>}
-		{app.url ? <a href={app.url} target="_blank" rel="noopener noreferrer">{app.name}</a> : app.name}
+		{app.url ? (
+			<a href={app.url} target="_blank" rel="noopener noreferrer">
+				{app.name}
+			</a>
+		) : (
+			app.name
+		)}
 	</>
 ))}
 
