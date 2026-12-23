@@ -8,10 +8,14 @@ const { title, description } = Astro.props;
 
 // Single-word section titles read as paths, matching the /blog heading.
 const heading = /^\w+$/.test(title) ? `/${title.toLowerCase()}` : title;
+// A long path wraps after a slash on phones, instead of running off the screen.
+const parts = heading.split(/(?<=.\/)/);
 ---
 
 <main id="main-content" class="app-layout" data-back-url={Astro.url.pathname}>
-	<h1 class="pixel-title">{heading}</h1>
+	<h1 class="pixel-title">
+		{parts.map((part, i) => <>{i > 0 && <wbr />}{part}</>)}
+	</h1>
 	{(description || Astro.slots.has("description")) && (
 		<p class="description"><slot name="description">{description}</slot></p>
 	)}
