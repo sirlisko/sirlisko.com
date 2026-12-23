@@ -12,14 +12,7 @@ const { stats } = Astro.props;
 
 <header class="hero">
 	<a href="/" class="portrait">
-		<Face
-			alt="sirlisko face"
-			width={200}
-			height={287}
-			densities={[1, 2]}
-			loading="eager"
-			fetchpriority="high"
-		/>
+		<Face alt="sirlisko face" width={105} height={150} />
 	</a>
 	<div class="name">
 		<h1>Luca Lischetti</h1>
@@ -54,11 +47,8 @@ const { stats } = Astro.props;
 }
 .portrait {
 	align-self: center;
-	& img {
+	& .face-img {
 		display: block;
-		width: 7rem;
-		height: auto;
-		image-rendering: pixelated;
 	}
 }
 .name {

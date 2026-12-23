@@ -5,13 +5,13 @@ import Face from "./Face.astro";
 <!-- Pinned opposite the nav on every page, so the face only moves when it morphs to or from home.
      The nav's own home link is the tab stop, so keyboards don't meet home twice. -->
 <a href="/" class="face-link" aria-label="Home" tabindex="-1">
-	<Face width={48} densities={[1, 2]} loading="eager" />
+	<Face width={63} height={90} />
 </a>
 
 <style>
 .face-link {
 	position: absolute;
-	top: 1.5rem;
+	top: 1rem;
 	left: 1.5rem;
 	z-index: 10;
 	opacity: 0.9;
@@ -21,7 +21,7 @@ import Face from "./Face.astro";
 		opacity: 1;
 	}
 
-	img {
+	.face-img {
 		display: block;
 	}
 }
@@ -29,6 +29,11 @@ import Face from "./Face.astro";
 @media (max-width: 820px) {
 	.face-link {
 		left: 1rem;
+
+		.face-img {
+			width: 42px;
+			height: 60px;
+		}
 	}
 }
 </style>

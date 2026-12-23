@@ -80,7 +80,7 @@ const MONO = dataUri(
 	join(fonts, "ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2"),
 	"font/woff2",
 );
-const FACE = dataUri("src/images/me.webp", "image/webp");
+const FACE = dataUri("src/images/face.svg", "image/svg+xml");
 
 const html = ({
 	title,
@@ -110,7 +110,7 @@ body {
 	padding: 0 96px;
 	border: 16px solid ${accent};
 }
-img { width: 280px; image-rendering: pixelated; flex-shrink: 0; }
+img { width: 273px; flex-shrink: 0; }
 .text { display: flex; flex-direction: column; gap: 36px; min-width: 0; }
 h1 { margin: 0; font: 400 72px/1.2 "Press Start 2P"; }
 p { margin: 0; font: 400 34px/1.4 "IBM Plex Mono"; opacity: 0.9; }

@@ -26,10 +26,16 @@ const loadFont = (family: string, weight: number) =>
 		),
 	);
 
-// satori can't decode webp, and smoothing would blur the pixel art.
+// sharp doesn't know CSS variables, so the sprite gets their fallback colours.
 const loadAvatar = async () => {
-	const png = await sharp(join(process.cwd(), "src/images/me.webp"))
-		.resize({ width: 64, kernel: sharp.kernel.nearest })
+	const svg = await readFile(
+		join(process.cwd(), "src/images/face.svg"),
+		"utf8",
+	);
+	const png = await sharp(
+		Buffer.from(svg.replace(/var\(--[\w-]+, (#\w+)\)/g, "$1")),
+	)
+		.resize({ width: 63, kernel: sharp.kernel.nearest })
 		.png()
 		.toBuffer();
 	return `data:image/png;base64,${png.toString("base64")}`;
@@ -96,7 +102,7 @@ export const renderGameBoyCard = async ({ title, subtitle, meta }: Card) => {
 		},
 		[
 			el("div", { display: "flex", alignItems: "center", gap: 20 }, [
-				{ type: "img", props: { src: avatar, width: 64, height: 92 } },
+				{ type: "img", props: { src: avatar, width: 63, height: 90 } },
 				el("span", {}, "sirlisko.com/blog"),
 			]),
 			meta && el("span", {}, meta),

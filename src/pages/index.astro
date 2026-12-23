@@ -28,16 +28,9 @@ import Layout from "../layouts/Layout.astro";
 			<div class="container grid">
 				<div class="face">
 					<Lamp />
-					{/* The face is min(70vw, 70vh) tall at a 0.7 aspect ratio, so its width tops out at 49% of the smaller side. */}
 					<span class="head">
-						<Face
-							alt="sirlisko face"
-							widths={[400, 700, 1000, 1244]}
-							sizes="(max-aspect-ratio: 1/1) 49vw, 49vh"
-							loading="eager"
-							fetchpriority="high"
-						/>
-						{/* Drawn on the photo's own 21×30 pixel grid, over the crown. */}
+						<Face alt="sirlisko face" />
+						{/* Drawn on the face's own 21×30 pixel grid, over the crown. */}
 						<svg
 							class="shine"
 							viewBox="0 0 21 30"
@@ -115,12 +108,13 @@ body {
 	display: block;
 }
 
-/* The lamp's beam reads it too, to take in the whole head. */
+/* Rounded to the sprite's 30 rows, so every pixel is a whole one.
+   The lamp's beam reads it too, to take in the whole head. */
 .face {
-	--face-height: min(70vw, 70dvh);
+	--face-height: round(down, min(70vw, 70dvh), 30px);
 	text-align: center;
 }
-/* Positioned so the ghost passes behind the photo, but not behind the rest of its column. */
+/* Positioned so the ghost passes behind the head, but not behind the rest of its column. */
 .head {
 	position: relative;
 	display: inline-block;
@@ -129,12 +123,11 @@ body {
 .shine {
 	display: none;
 }
-.face img {
+.face .face-img {
 	position: relative;
+	display: block;
 	height: var(--face-height);
-	/* the intrinsic width/height attributes are presentational hints, so the
-	   width has to be released explicitly for the aspect ratio to win */
-	width: auto;
+	aspect-ratio: 21 / 30;
 }
 /* At night a lamp hangs over the head, and now and then the wiring gives. */
 @media (prefers-color-scheme: dark) {
@@ -153,12 +146,12 @@ body {
 		position: relative;
 	}
 
-	.face img {
+	.face .face-img {
 		filter: brightness(0.95) sepia(0.15);
 		animation: flicker-face 11s -7s infinite;
 	}
 
-	.face:has([data-lamp][aria-pressed="false"]) img {
+	.face:has([data-lamp][aria-pressed="false"]) .face-img {
 		filter: brightness(0.35) sepia(0.15);
 		animation: none;
 	}
@@ -224,7 +217,7 @@ body {
 /* Tall tablets: sized by the height, the face would leave no room for the text. */
 @media screen and (min-width: 651px) and (max-aspect-ratio: 1 / 1) {
 	.face {
-		--face-height: min(70vw, 40dvh);
+		--face-height: round(down, min(70vw, 40dvh), 30px);
 	}
 }
 
