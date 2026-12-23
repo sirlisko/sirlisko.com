@@ -44,6 +44,14 @@ import Layout from "../layouts/Layout.astro";
 							/>
 							<path d="M9 3h3v1H9zM8 4h2v1H8z" fill="rgb(255 250 235 / 0.8)" />
 						</svg>
+						<button
+							type="button"
+							class="sunglasses"
+							aria-label="Sunglasses"
+							aria-pressed="true"
+							data-switch
+							data-track="sunglasses"
+						></button>
 					</span>
 				</div>
 				<div class="intro">
@@ -63,6 +71,17 @@ import Layout from "../layouts/Layout.astro";
 		</footer>
 	</div>
 </Layout>
+
+<script>
+import { initSwitches } from "../lib/switches";
+
+let cleanup: (() => void) | undefined;
+
+document.addEventListener("astro:page-load", () => {
+	cleanup?.();
+	cleanup = initSwitches(document);
+});
+</script>
 
 <style>
 html,
@@ -122,6 +141,29 @@ body {
 }
 .shine {
 	display: none;
+}
+/* The whole face is the target: the glasses alone are a thin one on a phone. */
+.sunglasses {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+
+	&:focus-visible {
+		outline: 3px solid currentColor;
+		outline-offset: 4px;
+	}
+}
+/* Three of the sprite's pixels down the nose, enough to look over them. */
+.head :global(.glasses) {
+	transition: translate 0.2s steps(3);
+}
+.head:has([aria-pressed="false"]) :global(.glasses) {
+	translate: 0 3px;
 }
 .face .face-img {
 	position: relative;
