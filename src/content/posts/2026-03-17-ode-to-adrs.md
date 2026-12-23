@@ -57,11 +57,11 @@ Now, with AI tools becoming part of our daily workflow, writing and maintaining 
 
 This doesn't mean the thinking is automated. You still need to understand the trade-offs, debate the options with your team, and make the call. But the mechanical overhead of writing it all down? That's been drastically reduced. There's really no excuse anymore.
 
-## What's Next
+## What Came Next
 
-I've been writing ADRs almost weekly in my current project, and some of them have turned into quite thorough documents, covering everything from image format strategies in React Native to offline mutation queues and cache persistence. I'm planning to start porting some of the best ones into blog posts, as I think they could be genuinely useful to others facing similar decisions.
+I've been writing ADRs almost weekly in my current project, and some of them have turned into quite thorough documents, covering everything from image format strategies in React Native to offline mutation queues and cache persistence. I turned some of the best ones into blog posts, as I think they could be useful to others facing similar decisions.
 
-In particular, I'm working on a series of 2-3 posts about **my experiences with React Native / Expo**, covering topics like image format selection (WebP vs SVG vs Lottie), compression strategies, and how to keep your app bundle lean. Stay tuned for that.
+You can find them in the series [A Year Building a React Native App with Expo](/blog/a-year-building-a-react-native-app-with-expo).
 
 ## Keep the Documentation in the Code
 
