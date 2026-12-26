@@ -1,5 +1,5 @@
 ---
-title: Jailbreaking My Old Kindle
+title: Jailbreaking My Old Kindle Paperwhite (6th Generation)
 description: How a Kindle Paperwhite that Amazon considered dead came back to life, faster and more capable than before, after I jailbroke it and installed KOReader.
 pubDatetime: 2026-09-07
 tags:
