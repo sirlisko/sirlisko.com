@@ -12,9 +12,13 @@ import { cli, hardware, USES_LAST_UPDATED, uses } from "./uses";
 // Blog pages are built from the posts, not one file each, so only their prefix is checked here.
 const isBlog = (path: string) => path === "/blog" || path.startsWith("/blog/");
 
+// Written by @astrojs/sitemap at build time, so there's no source file to look for.
+const SITEMAP = "/sitemap-index.xml";
+
 /** A path on this site has to be a page or a public file. */
 const resolves = (path: string) =>
 	isBlog(path) ||
+	path === SITEMAP ||
 	existsSync(`src/pages/${path === "/" ? "index" : path.slice(1)}.astro`) ||
 	existsSync(`public${path}`);
 
