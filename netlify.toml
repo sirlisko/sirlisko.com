@@ -27,6 +27,21 @@ to = "/blog/tags/dev"
 status = 301
 
 [[redirects]]
+from = "/blog/tags/dev-life"
+to = "/blog/tags/dev"
+status = 301
+
+[[redirects]]
+from = "/blog/tag/dev-life"
+to = "/blog/tags/dev"
+status = 301
+
+[[redirects]]
+from = "/blog/southeast-asia-2026"
+to = "/blog/southeast-asia-2026-part-1"
+status = 301
+
+[[redirects]]
 from = "/blog/reasonsto-2015"
 to = "/blog/reasons-to-2015"
 status = 301
@@ -92,6 +107,11 @@ status = 301
 [[redirects]]
 from = "/atom.xml"
 to = "/blog/rss.xml"
+status = 301
+
+[[redirects]]
+from = "/sitemap.xml"
+to = "/sitemap-index.xml"
 status = 301
 
 # The light variants are gone; keep links already sent out working.
